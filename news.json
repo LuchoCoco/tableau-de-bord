@@ -1,82 +1,82 @@
 {
- "genere": "2026-11-29T13:40:36+00:00",
- "genereMs": 1795959634659,
+ "genere": "2026-11-30T15:58:27+00:00",
+ "genereMs": 1796054304601,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
-     "dateMs": 1795958900000
-    },
-    {
-     "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+     "titre": "L'entreprise Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger, après le scandale autour de son patron",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1795958637000
+     "lien": "https://www.franceinfo.fr/internet/nvidia/l-entreprise-nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-apres-le-scandale-autour-de-son-patron_8307141.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796053846000
     },
     {
-     "titre": "La Marine nationale a intercepté plus d'une tonne d'amphétamines au large de Mayotte",
+     "titre": "Un dîner autour de Gérard Larcher pourra-t-il départager les candidats de la droite ?",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/drogue/la-marine-nationale-a-intercepte-plus-d-une-tonne-d-amphetamines-au-large-de-mayotte_8305764.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1795957415000
+     "lien": "https://www.franceinfo.fr/elections/un-diner-autour-de-gerard-larcher-pourra-t-il-departager-les-candidats-de-la-droite_8307063.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796053835000
     },
     {
-     "titre": "\"Il y a de beaux espaces et on s'y sent bien\" : le maire de Grigny veut recevoir des influenceurs et redorer l'image de sa ville",
+     "titre": "En Israël, les négociations pour un gouvernement d'union avec le parti de Benyamin Nétanyahou sont dans une \"impasse\", assure Gadi Eisenkot",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/reportage-il-y-a-de-beaux-espaces-et-on-s-y-sent-bien-le-maire-de-grigny-veut-recevoir-des-influenceurs-et-redorer-l-image-de-sa-ville_8303553.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1795957344000
+     "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-assure-gadi-eisenkot_8307048.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796053664000
     },
     {
-     "titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+     "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1795957266000
+     "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796053581000
     },
     {
-     "titre": "« On s’installe là, dans la cabane du jardin de mes parents, on construit cette nouvelle relation parent-enfants, juste tous les trois »",
+     "titre": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/intimites/article/2026/11/29/on-s-installe-la-dans-la-cabane-du-jardin-de-mes-parents-on-construit-cette-nouvelle-relation-parent-enfants-juste-tous-les-trois_6816344_6190330.html",
-     "dateMs": 1795957222000
+     "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html",
+     "dateMs": 1796051819000
     },
     {
-     "titre": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
+     "titre": "Qu’est-ce que le savoir véritable ? « Les Petites Méditations » d’Abdennour Bidar",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
-     "dateMs": 1795956478000
+     "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/11/30/qu-est-ce-que-le-savoir-veritable-les-petites-meditations-d-abdennour-bidar_6816645_6038514.html",
+     "dateMs": 1796050811000
     },
     {
-     "titre": "Affaire Robert Boulin : Le corps de l’ancien ministre a été exhumé pour être autopsié",
+     "titre": "Bretagne : Après la découverte d’un homme pendu et des corps calcinés de ses voisins, le scénario macabre se précise",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4266578-20261129-affaire-robert-boulin-corps-ancien-ministre-exhume-etre-autopsie?at_medium=display&at_campaign=149",
-     "dateMs": 1795955676000
+     "lien": "https://www.20minutes.fr/faits_divers/4266919-20261130-bretagne-apres-decouverte-homme-pendu-corps-calcines-voisins-scenario-macabre-precise?at_medium=display&at_campaign=149",
+     "dateMs": 1796050040000
     },
     {
-     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+     "titre": "OM-Levski Sofia : une enquête ouverte par le parquet bulgare pour tentatives de meurtre",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
-     "dateMs": 1795954927000
+     "lien": "https://www.lemonde.fr/societe/article/2026/11/30/om-levski-sofia-une-enquete-ouverte-par-le-parquet-bulgare-pour-tentatives-de-meurtre_6816642_3224.html",
+     "dateMs": 1796048848000
     },
     {
-     "titre": "Convention de la jeunesse du RN à Paris : Plusieurs blessés et des interpellations lors de heurts",
+     "titre": "Violences avant OM - Sofia : Le parquet bulgare ouvre une enquête pour tentatives de meurtre",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4266566-20261129-convention-jeunesse-rn-paris-plusieurs-blesses-interpellations-lors-heurts?at_medium=display&at_campaign=149",
-     "dateMs": 1795948279000
+     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4266913-20261130-violences-avant-om-sofia-parquet-bulgare-ouvre-enquete-tentatives-meurtre?at_medium=display&at_campaign=149",
+     "dateMs": 1796048657000
     },
     {
-     "titre": "Paris : Une péniche sécurisée après avoir heurté une pile du pont de Bir-Hakeim",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4266562-20261129-paris-peniche-securisee-apres-avoir-heurte-pile-pont-bir-hakeim?at_medium=display&at_campaign=149",
-     "dateMs": 1795945642000
+     "titre": "Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html",
+     "dateMs": 1796047210000
     },
     {
-     "titre": "« Violences inadmissibles », policier hospitalisé… Ce que l’on sait des heurts en marge du Canon français à Biarritz",
+     "titre": "Législatives en Espagne : « Un partenaire remuant »… Mission impossible pour le PP de gouverner avec Vox ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4266561-20261129-violences-inadmissibles-policier-hospitalise-sait-heurts-marge-canon-francais-biarritz?at_medium=display&at_campaign=149",
-     "dateMs": 1795945222000
+     "lien": "https://www.20minutes.fr/monde/espagne/4266854-20261130-legislatives-espagne-partenaire-remuant-mission-impossible-pp-gouverner-vox?at_medium=display&at_campaign=149",
+     "dateMs": 1796046337000
+    },
+    {
+     "titre": "France - Afrique du Sud : Louis Bielle-Biarrey victime d’une fracture du péroné sur le plaquage horrible d’Arendse",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/rugby/4266881-20261130-france-afrique-sud-louis-bielle-biarrey-victime-fracture-perone-plaquage-horrible-arendse?at_medium=display&at_campaign=149",
+     "dateMs": 1796046240000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Législatives en Espagne: «Le taux de participation va déterminer l'issue de ce scrutin»",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261129-l%C3%A9gislatives-en-espagne-le-taux-de-participation-va-d%C3%A9terminer-l-issue-de-ce-scrutin",
-     "dateMs": 1795959085000
+     "titre": "Sahel : les dessous du business d’otages",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261130-sahel-les-dessous-du-business-d-otages",
+     "dateMs": 1796053629000
     },
     {
-     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
-     "dateMs": 1795957680000
-    },
-    {
-     "titre": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+     "titre": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1795956716000
+     "lien": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796053603000
     },
     {
-     "titre": "🔴 Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
-     "dateMs": 1795956675000
-    },
-    {
-     "titre": "Mike Love, chanteur et cofondateur des Beach Boys, est mort à 85 ans",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-mike-love-chanteur-et-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
-     "dateMs": 1795956084000
-    },
-    {
-     "titre": "Iran : le rial atteint un niveau historiquement bas, les prix s'envolent",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-iran-le-rial-atteint-un-niveau-historiquement-bas-les-prix-s-envolent",
-     "dateMs": 1795956010000
-    },
-    {
-     "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
-     "dateMs": 1795955931000
-    },
-    {
-     "titre": "Irak: sept nouveaux jihadistes français condamnés à la perpétuité, dont Quentin Lebrun",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261129-irak-sept-nouveaux-jihadistes-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-dont-quentin-lebrun",
-     "dateMs": 1795955198000
-    },
-    {
-     "titre": "L’« humiliation » de Sanae Takaichi à Shenzhen illustre l’isolement diplomatique du Japon",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/11/29/l-humiliation-de-sanae-takaichi-a-shenzhen-illustre-l-isolement-diplomatique-du-japon_6816338_3232.html",
-     "dateMs": 1795953609000
-    },
-    {
-     "titre": "Oksana Mitrofanova, politiste : « L’Ukraine représente déjà un des enjeux majeurs de l’élection présidentielle française »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html",
-     "dateMs": 1795950014000
-    },
-    {
-     "titre": "Yémen: les Houthis et les Saoudiens se menacent mutuellement de frapper des infrastructures portuaires",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261129-y%C3%A9men-les-houthis-et-les-saoudiens-se-menacent-mutuellement-de-frapper-des-infrastructures-portuaires",
-     "dateMs": 1795949503000
-    },
-    {
-     "titre": "Why Spain's election is so important",
+     "titre": "Court rejects Sarkozy appeal in Libya campaign financing case",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1795941707000
+     "lien": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796053326000
+    },
+    {
+     "titre": "Gabon : le parti d'Ali Bongo réaffirme son soutien au président Oligui Nguema",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-gabon-le-parti-d-ali-bongo-r%C3%A9affirme-son-soutien-au-pr%C3%A9sident-oligui-nguema",
+     "dateMs": 1796052481000
+    },
+    {
+     "titre": "Financement libyen : Sarkozy condamné en appel à cinq de prison ferme, pas de mandat de dépôt",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
+     "dateMs": 1796050731000
+    },
+    {
+     "titre": "Angie et Thibaut de Longeville : deux rencontres, deux parcours",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261130-angie-et-thibaut-de-longeville-deux-rencontres-deux-parcours",
+     "dateMs": 1796049873000
+    },
+    {
+     "titre": "Israël: «Gadi Eisenkot n’arrive pas à former une majorité telle qu’il souhaiterait l’avoir»",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261130-isra%C3%ABl-gadi-eisenkot-n-arrive-pas-%C3%A0-former-une-majorit%C3%A9-telle-qu-il-souhaiterait-l-avoir",
+     "dateMs": 1796049334000
+    },
+    {
+     "titre": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796048919000
+    },
+    {
+     "titre": "Côte d’Ivoire: attention à cette fausse capture d’écran usurpant le logo de RFI",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261130-c%C3%B4te-d-ivoire-attention-%C3%A0-cette-fausse-capture-d-%C3%A9cran-usurpant-le-logo-de-rfi",
+     "dateMs": 1796047300000
+    },
+    {
+     "titre": "Elections en Espagne : « Dire que la dictature n’était pas si mauvaise est devenu une mode parmi les jeunes »",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-dire-que-la-dictature-n-etait-pas-si-mauvaise-est-devenu-une-mode-parmi-les-jeunes_6816639_3232.html",
+     "dateMs": 1796047208000
+    },
+    {
+     "titre": "Le Syrien Riad Seif, entrepreneur et opposant atypique, est mort",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/11/30/le-syrien-riad-seif-entrepreneur-et-opposant-atypique-est-mort_6816638_3382.html",
+     "dateMs": 1796046951000
+    },
+    {
+     "titre": "La Thaïlande vote une loi qui consacre le droit à un air pur",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/environnement/20261130-la-tha%C3%AFlande-vote-une-loi-qui-consacre-le-droit-%C3%A0-un-air-pur",
+     "dateMs": 1796046483000
     }
    ]
   }
