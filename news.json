@@ -1,82 +1,82 @@
 {
- "genere": "2026-11-30T15:58:27+00:00",
- "genereMs": 1796054304601,
+ "genere": "2026-12-01T22:58:24+00:00",
+ "genereMs": 1796165902500,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "L'entreprise Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger, après le scandale autour de son patron",
+     "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/nvidia/l-entreprise-nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-apres-le-scandale-autour-de-son-patron_8307141.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796053846000
+     "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796165196000
     },
     {
-     "titre": "Un dîner autour de Gérard Larcher pourra-t-il départager les candidats de la droite ?",
+     "titre": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/un-diner-autour-de-gerard-larcher-pourra-t-il-departager-les-candidats-de-la-droite_8307063.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796053835000
+     "lien": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796162019000
     },
     {
-     "titre": "En Israël, les négociations pour un gouvernement d'union avec le parti de Benyamin Nétanyahou sont dans une \"impasse\", assure Gadi Eisenkot",
+     "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+     "dateMs": 1796161460000
+    },
+    {
+     "titre": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
+     "dateMs": 1796160895000
+    },
+    {
+     "titre": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-assure-gadi-eisenkot_8307048.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796053664000
+     "lien": "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796160368000
     },
     {
-     "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
+     "titre": "L'acteur américain Willem Dafoe présidera le jury de la Berlinale 2027",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796053581000
+     "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-willem-dafoe-presidera-le-jury-de-la-berlinale-2027_8310096.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796159613000
     },
     {
-     "titre": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html",
-     "dateMs": 1796051819000
-    },
-    {
-     "titre": "Qu’est-ce que le savoir véritable ? « Les Petites Méditations » d’Abdennour Bidar",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/11/30/qu-est-ce-que-le-savoir-veritable-les-petites-meditations-d-abdennour-bidar_6816645_6038514.html",
-     "dateMs": 1796050811000
-    },
-    {
-     "titre": "Bretagne : Après la découverte d’un homme pendu et des corps calcinés de ses voisins, le scénario macabre se précise",
+     "titre": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4266919-20261130-bretagne-apres-decouverte-homme-pendu-corps-calcines-voisins-scenario-macabre-precise?at_medium=display&at_campaign=149",
-     "dateMs": 1796050040000
+     "lien": "https://www.20minutes.fr/politique/4267227-20261201-presidentielle-2027-lettre-ouverte-teddy-riner-francais-redigee-ia?at_medium=display&at_campaign=149",
+     "dateMs": 1796159503000
     },
     {
-     "titre": "OM-Levski Sofia : une enquête ouverte par le parquet bulgare pour tentatives de meurtre",
+     "titre": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/11/30/om-levski-sofia-une-enquete-ouverte-par-le-parquet-bulgare-pour-tentatives-de-meurtre_6816642_3224.html",
-     "dateMs": 1796048848000
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
+     "dateMs": 1796156007000
     },
     {
-     "titre": "Violences avant OM - Sofia : Le parquet bulgare ouvre une enquête pour tentatives de meurtre",
+     "titre": "Mobilisation du 1er décembre : Beaucoup moins de monde dans la rue, de 48.000 à 100.000 manifestants",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4266913-20261130-violences-avant-om-sofia-parquet-bulgare-ouvre-enquete-tentatives-meurtre?at_medium=display&at_campaign=149",
-     "dateMs": 1796048657000
+     "lien": "https://www.20minutes.fr/societe/4267220-20261201-mobilisation-1er-decembre-beaucoup-moins-monde-rue-48-000-100-000-manifestants?at_medium=display&at_campaign=149",
+     "dateMs": 1796155841000
     },
     {
-     "titre": "Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel",
+     "titre": "« Coalition des démocrates et républicains » : Des députés macronistes créent une association pour organiser la primaire",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4267199-20261201-coalition-democrates-republicains-deputes-macronistes-creent-association-organiser-primaire?at_medium=display&at_campaign=149",
+     "dateMs": 1796155208000
+    },
+    {
+     "titre": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html",
-     "dateMs": 1796047210000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+     "dateMs": 1796154304000
     },
     {
-     "titre": "Législatives en Espagne : « Un partenaire remuant »… Mission impossible pour le PP de gouverner avec Vox ?",
+     "titre": "Affaire Zecler : Les trois policiers ne font pas appel, leur condamnation est définitive",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/espagne/4266854-20261130-legislatives-espagne-partenaire-remuant-mission-impossible-pp-gouverner-vox?at_medium=display&at_campaign=149",
-     "dateMs": 1796046337000
-    },
-    {
-     "titre": "France - Afrique du Sud : Louis Bielle-Biarrey victime d’une fracture du péroné sur le plaquage horrible d’Arendse",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/rugby/4266881-20261130-france-afrique-sud-louis-bielle-biarrey-victime-fracture-perone-plaquage-horrible-arendse?at_medium=display&at_campaign=149",
-     "dateMs": 1796046240000
+     "lien": "https://www.20minutes.fr/justice/4267216-20261201-affaire-zecler-trois-policiers-font-appel-condamnation-definitive?at_medium=display&at_campaign=149",
+     "dateMs": 1796152906000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Sahel : les dessous du business d’otages",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261130-sahel-les-dessous-du-business-d-otages",
-     "dateMs": 1796053629000
-    },
-    {
-     "titre": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+     "titre": "Mass trial of more than 560 alleged gang members begins in El Salvador",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796053603000
+     "lien": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796164349000
     },
     {
-     "titre": "Court rejects Sarkozy appeal in Libya campaign financing case",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796053326000
-    },
-    {
-     "titre": "Gabon : le parti d'Ali Bongo réaffirme son soutien au président Oligui Nguema",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-gabon-le-parti-d-ali-bongo-r%C3%A9affirme-son-soutien-au-pr%C3%A9sident-oligui-nguema",
-     "dateMs": 1796052481000
-    },
-    {
-     "titre": "Financement libyen : Sarkozy condamné en appel à cinq de prison ferme, pas de mandat de dépôt",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
-     "dateMs": 1796050731000
-    },
-    {
-     "titre": "Angie et Thibaut de Longeville : deux rencontres, deux parcours",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261130-angie-et-thibaut-de-longeville-deux-rencontres-deux-parcours",
-     "dateMs": 1796049873000
-    },
-    {
-     "titre": "Israël: «Gadi Eisenkot n’arrive pas à former une majorité telle qu’il souhaiterait l’avoir»",
+     "titre": "Gaza: «Les Gazaouis privés de tout meurent à petit feu», alerte MSF",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261130-isra%C3%ABl-gadi-eisenkot-n-arrive-pas-%C3%A0-former-une-majorit%C3%A9-telle-qu-il-souhaiterait-l-avoir",
-     "dateMs": 1796049334000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-gaza-les-gazaouis-priv%C3%A9s-de-tout-meurent-%C3%A0-petit-feu-alerte-msf",
+     "dateMs": 1796161046000
     },
     {
-     "titre": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+     "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796048919000
+     "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796159426000
     },
     {
-     "titre": "Côte d’Ivoire: attention à cette fausse capture d’écran usurpant le logo de RFI",
+     "titre": "L'américain Ford arrêtera la production de voitures en Allemagne en 2028",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261130-c%C3%B4te-d-ivoire-attention-%C3%A0-cette-fausse-capture-d-%C3%A9cran-usurpant-le-logo-de-rfi",
-     "dateMs": 1796047300000
+     "lien": "https://www.rfi.fr/fr/europe/20261201-l-am%C3%A9ricain-ford-arr%C3%AAtera-la-production-de-voitures-en-allemagne-en-2028",
+     "dateMs": 1796158957000
     },
     {
-     "titre": "Elections en Espagne : « Dire que la dictature n’était pas si mauvaise est devenu une mode parmi les jeunes »",
+     "titre": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+     "dateMs": 1796158952000
+    },
+    {
+     "titre": "Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-dire-que-la-dictature-n-etait-pas-si-mauvaise-est-devenu-une-mode-parmi-les-jeunes_6816639_3232.html",
-     "dateMs": 1796047208000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html",
+     "dateMs": 1796156630000
     },
     {
-     "titre": "Le Syrien Riad Seif, entrepreneur et opposant atypique, est mort",
+     "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+     "dateMs": 1796155378000
+    },
+    {
+     "titre": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/11/30/le-syrien-riad-seif-entrepreneur-et-opposant-atypique-est-mort_6816638_3382.html",
-     "dateMs": 1796046951000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html",
+     "dateMs": 1796154976000
     },
     {
-     "titre": "La Thaïlande vote une loi qui consacre le droit à un air pur",
+     "titre": "Nigéria : la raffinerie Dangote fait une entrée historique en bourse",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-nig%C3%A9ria-la-raffinerie-dangote-fait-une-entr%C3%A9e-historique-en-bourse",
+     "dateMs": 1796153607000
+    },
+    {
+     "titre": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796153074000
+    },
+    {
+     "titre": "Israël: face aux avancées de Gadi Eisenkot, Benyamin Netanyahu s’active et appelle à manifester",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/environnement/20261130-la-tha%C3%AFlande-vote-une-loi-qui-consacre-le-droit-%C3%A0-un-air-pur",
-     "dateMs": 1796046483000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-face-aux-avanc%C3%A9es-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-appelle-%C3%A0-manifester",
+     "dateMs": 1796150873000
+    },
+    {
+     "titre": "Philippe Ballard (RN) : \"Le RN est le seul parti à pouvoir avoir une majorité à l'Assemblée\"",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261201-philippe-ballard-rn-seul-parti-pouvoir-avoir-majorit%C3%A9-assembl%C3%A9e",
+     "dateMs": 1796150053000
     }
    ]
   }
