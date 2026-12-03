@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-01T22:58:24+00:00",
- "genereMs": 1796165902500,
+ "genere": "2026-12-03T04:07:48+00:00",
+ "genereMs": 1796270866150,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796165196000
-    },
-    {
-     "titre": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796162019000
-    },
-    {
-     "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+     "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
-     "dateMs": 1796161460000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+     "dateMs": 1796266785000
     },
     {
-     "titre": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
+     "titre": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
-     "dateMs": 1796160895000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+     "dateMs": 1796258800000
     },
     {
-     "titre": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
+     "titre": "Disparition de Marion Wagon : Une autre affaire non élucidée relancée",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4267482-20261203-disparition-marion-wagon-autre-affaire-non-elucidee-relancee?at_medium=display&at_campaign=149",
+     "dateMs": 1796257845000
+    },
+    {
+     "titre": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796160368000
+     "lien": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796255520000
     },
     {
-     "titre": "L'acteur américain Willem Dafoe présidera le jury de la Berlinale 2027",
+     "titre": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+     "dateMs": 1796254421000
+    },
+    {
+     "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
+     "dateMs": 1796253578000
+    },
+    {
+     "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-willem-dafoe-presidera-le-jury-de-la-berlinale-2027_8310096.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796159613000
+     "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796253048000
     },
     {
-     "titre": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
+     "titre": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796252214000
+    },
+    {
+     "titre": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796250993000
+    },
+    {
+     "titre": "Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4267227-20261201-presidentielle-2027-lettre-ouverte-teddy-riner-francais-redigee-ia?at_medium=display&at_campaign=149",
-     "dateMs": 1796159503000
+     "lien": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres?at_medium=display&at_campaign=149",
+     "dateMs": 1796243667000
     },
     {
-     "titre": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
-     "dateMs": 1796156007000
-    },
-    {
-     "titre": "Mobilisation du 1er décembre : Beaucoup moins de monde dans la rue, de 48.000 à 100.000 manifestants",
+     "titre": "Jul et les rappeurs en tête du streaming 2026 sur Spotify, Theodora cartonne aussi",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4267220-20261201-mobilisation-1er-decembre-beaucoup-moins-monde-rue-48-000-100-000-manifestants?at_medium=display&at_campaign=149",
-     "dateMs": 1796155841000
+     "lien": "https://www.20minutes.fr/arts-stars/culture/musique/4267461-20261202-jul-rappeurs-tete-streaming-2026-spotify-theodora-cartonne-aussi?at_medium=display&at_campaign=149",
+     "dateMs": 1796243072000
     },
     {
-     "titre": "« Coalition des démocrates et républicains » : Des députés macronistes créent une association pour organiser la primaire",
+     "titre": "Transports en Île-de-France : Navigo annuel à plus de 1.000 euros, ticket à 2,60 euros… Voici les nouveaux tarifs 2027",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4267199-20261201-coalition-democrates-republicains-deputes-macronistes-creent-association-organiser-primaire?at_medium=display&at_campaign=149",
-     "dateMs": 1796155208000
-    },
-    {
-     "titre": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-     "dateMs": 1796154304000
-    },
-    {
-     "titre": "Affaire Zecler : Les trois policiers ne font pas appel, leur condamnation est définitive",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/justice/4267216-20261201-affaire-zecler-trois-policiers-font-appel-condamnation-definitive?at_medium=display&at_campaign=149",
-     "dateMs": 1796152906000
+     "lien": "https://www.20minutes.fr/societe/4267454-20261202-transports-ile-france-navigo-annuel-plus-1-000-euros-ticket-2-60-euros-voici-nouveaux-tarifs-2027?at_medium=display&at_campaign=149",
+     "dateMs": 1796238521000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "titre": "Trump condemns decision to strip John Wayne's name from California airport",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796164349000
+     "lien": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796269566000
     },
     {
-     "titre": "Gaza: «Les Gazaouis privés de tout meurent à petit feu», alerte MSF",
+     "titre": "En Une du «Time», Macron assure qu'il peut battre Le Pen s'il pouvait se représenter",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-gaza-les-gazaouis-priv%C3%A9s-de-tout-meurent-%C3%A0-petit-feu-alerte-msf",
-     "dateMs": 1796161046000
+     "lien": "https://www.rfi.fr/fr/france/20261203-en-une-du-time-macron-assure-qu-il-peut-battre-le-pen-s-il-pouvait-se-repr%C3%A9senter",
+     "dateMs": 1796268816000
     },
     {
-     "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796159426000
-    },
-    {
-     "titre": "L'américain Ford arrêtera la production de voitures en Allemagne en 2028",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261201-l-am%C3%A9ricain-ford-arr%C3%AAtera-la-production-de-voitures-en-allemagne-en-2028",
-     "dateMs": 1796158957000
-    },
-    {
-     "titre": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+     "titre": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
-     "dateMs": 1796158952000
+     "lien": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+     "dateMs": 1796267936000
     },
     {
-     "titre": "Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine",
+     "titre": "A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html",
-     "dateMs": 1796156630000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html",
+     "dateMs": 1796265011000
     },
     {
-     "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+     "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-     "dateMs": 1796155378000
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-haiti-carrefour-nouvelle-operation-gangs-police-armee-salvador",
+     "dateMs": 1796263357000
     },
     {
-     "titre": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
+     "titre": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+     "dateMs": 1796262083000
+    },
+    {
+     "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html",
-     "dateMs": 1796154976000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
+     "dateMs": 1796258181000
     },
     {
-     "titre": "Nigéria : la raffinerie Dangote fait une entrée historique en bourse",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-nig%C3%A9ria-la-raffinerie-dangote-fait-une-entr%C3%A9e-historique-en-bourse",
-     "dateMs": 1796153607000
-    },
-    {
-     "titre": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+     "titre": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796153074000
+     "lien": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796256942000
     },
     {
-     "titre": "Israël: face aux avancées de Gadi Eisenkot, Benyamin Netanyahu s’active et appelle à manifester",
+     "titre": "Rubio warns Ukraine war risks spreading into other countries",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796254876000
+    },
+    {
+     "titre": "Syrie: grâce à un projet de réforme, les femmes pourraient transmettre leur nationalité à leurs enfants",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-face-aux-avanc%C3%A9es-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-appelle-%C3%A0-manifester",
-     "dateMs": 1796150873000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-gr%C3%A2ce-%C3%A0-un-projet-de-r%C3%A9forme-les-femmes-pourraient-transmettre-leur-nationalit%C3%A9-%C3%A0-leurs-enfants",
+     "dateMs": 1796254021000
     },
     {
-     "titre": "Philippe Ballard (RN) : \"Le RN est le seul parti à pouvoir avoir une majorité à l'Assemblée\"",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261201-philippe-ballard-rn-seul-parti-pouvoir-avoir-majorit%C3%A9-assembl%C3%A9e",
-     "dateMs": 1796150053000
+     "titre": "Italie: la dépression des travailleuses domestiques venues des pays de l'Est dit le «syndrome italien»",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/reportage-international/20261202-italie-la-d%C3%A9pression-des-travailleuses-domestiques-venues-des-pays-de-l-est-dit-le-syndrome-italien",
+     "dateMs": 1796254020000
+    },
+    {
+     "titre": "Outre-mer: des politiques publiques inadaptées face aux violences faites aux enfants",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/reportage-france/20261202-outre-mer-des-politiques-publiques-inadapt%C3%A9es-face-aux-violences-faites-aux-enfants",
+     "dateMs": 1796253992000
     }
    ]
   }
