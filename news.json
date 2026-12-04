@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-03T04:07:48+00:00",
- "genereMs": 1796270866150,
+ "genere": "2026-12-04T05:27:45+00:00",
+ "genereMs": 1796362063574,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
-     "dateMs": 1796266785000
-    },
-    {
-     "titre": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
-     "dateMs": 1796258800000
-    },
-    {
-     "titre": "Disparition de Marion Wagon : Une autre affaire non élucidée relancée",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4267482-20261203-disparition-marion-wagon-autre-affaire-non-elucidee-relancee?at_medium=display&at_campaign=149",
-     "dateMs": 1796257845000
-    },
-    {
-     "titre": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+     "titre": "\"Alice\" : la première réalisatrice de l'histoire ressuscitée dans une captivante fresque sur les débuts du 7e art",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796255520000
+     "lien": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796361002000
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+     "titre": "« La dure réalité des banlieues »… Dans l’académie de Créteil, ados et profs dénoncent des contrôles au faciès",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4267369-20261204-dure-realite-banlieues-academie-creteil-ados-profs-denoncent-controles-facies?at_medium=display&at_campaign=149",
+     "dateMs": 1796360557000
+    },
+    {
+     "titre": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
-     "dateMs": 1796254421000
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
+     "dateMs": 1796360439000
     },
     {
-     "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+     "titre": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
-     "dateMs": 1796253578000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
+     "dateMs": 1796360409000
     },
     {
-     "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
+     "titre": "Pourquoi le résultat de l'appel d'offres de la Ligue 1 est un moment charnière pour le football français",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796253048000
+     "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796360403000
     },
     {
-     "titre": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
+     "titre": "\"Je ne vous dirai pas qui étaient mes monstres, ce n'est pas la peine d'insister\" : Jean-Pierre Jeunet de retour au cinéma avec \"Changer l'eau des fleurs\"",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796252214000
+     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-je-ne-vous-dirai-pas-qui-etaient-mes-monstres-ce-n-est-pas-la-peine-d-insister-jean-pierre-jeunet-de-retour-au-cinema-avec-changer-l-eau-des-fleurs_8310885.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796360402000
     },
     {
-     "titre": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
+     "titre": "\"On me répétait que ça ne marcherait jamais\" : on vous raconte la naissance en 1987 du Téléthon, qui a bien failli ne jamais voir le jour",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796250993000
+     "lien": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796359851000
     },
     {
-     "titre": "Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres?at_medium=display&at_campaign=149",
-     "dateMs": 1796243667000
+     "titre": "Guadeloupe : des manifestants tentent d’empêcher Jordan Bardella de se rendre sur un plateau de télévision",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
+     "dateMs": 1796359282000
     },
     {
-     "titre": "Jul et les rappeurs en tête du streaming 2026 sur Spotify, Theodora cartonne aussi",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/culture/musique/4267461-20261202-jul-rappeurs-tete-streaming-2026-spotify-theodora-cartonne-aussi?at_medium=display&at_campaign=149",
-     "dateMs": 1796243072000
+     "titre": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
+     "dateMs": 1796359204000
     },
     {
-     "titre": "Transports en Île-de-France : Navigo annuel à plus de 1.000 euros, ticket à 2,60 euros… Voici les nouveaux tarifs 2027",
+     "titre": "Guerre en Ukraine : « J’ai eu de la chance »… Après sept ans dans les prisons russes, il témoigne pour les autres",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4267454-20261202-transports-ile-france-navigo-annuel-plus-1-000-euros-ticket-2-60-euros-voici-nouveaux-tarifs-2027?at_medium=display&at_campaign=149",
-     "dateMs": 1796238521000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4267375-20261204-guerre-ukraine-chance-apres-sept-ans-prisons-russes-temoigne-autres?at_medium=display&at_campaign=149",
+     "dateMs": 1796357256000
+    },
+    {
+     "titre": "Violences lors du match OM-Sofia : Un supporteur marseillais, qui a admis avoir donné des coups, mis en examen",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4267748-20261203-violences-lors-match-om-sofia-supporteur-marseillais-admis-avoir-donne-coups-mis-examen?at_medium=display&at_campaign=149",
+     "dateMs": 1796328347000
+    },
+    {
+     "titre": "Etats-Unis : Les corps de quatre femmes disparues depuis dix ans retrouvées dans le garage d’un homme décédé",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/etats-unis/4267747-20261203-etats-unis-corps-quatre-femmes-disparues-depuis-dix-ans-retrouvees-garage-homme-decede?at_medium=display&at_campaign=149",
+     "dateMs": 1796326179000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Trump condemns decision to strip John Wayne's name from California airport",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796269566000
-    },
-    {
-     "titre": "En Une du «Time», Macron assure qu'il peut battre Le Pen s'il pouvait se représenter",
+     "titre": "Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261203-en-une-du-time-macron-assure-qu-il-peut-battre-le-pen-s-il-pouvait-se-repr%C3%A9senter",
-     "dateMs": 1796268816000
+     "lien": "https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes",
+     "dateMs": 1796361548000
     },
     {
-     "titre": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
-     "dateMs": 1796267936000
+     "titre": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796361030000
     },
     {
-     "titre": "A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun",
+     "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html",
-     "dateMs": 1796265011000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
+     "dateMs": 1796360435000
     },
     {
-     "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-haiti-carrefour-nouvelle-operation-gangs-police-armee-salvador",
-     "dateMs": 1796263357000
-    },
-    {
-     "titre": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
-     "dateMs": 1796262083000
-    },
-    {
-     "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+     "titre": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
-     "dateMs": 1796258181000
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
+     "dateMs": 1796360422000
     },
     {
-     "titre": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796256942000
+     "lien": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796359128000
     },
     {
-     "titre": "Rubio warns Ukraine war risks spreading into other countries",
+     "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
+     "dateMs": 1796359043000
+    },
+    {
+     "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796254876000
+     "lien": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796358151000
     },
     {
-     "titre": "Syrie: grâce à un projet de réforme, les femmes pourraient transmettre leur nationalité à leurs enfants",
+     "titre": "Défense: trois géants israéliens de l'armement apportent leur soutien aux ambitions du Maroc dans le secteur",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-gr%C3%A2ce-%C3%A0-un-projet-de-r%C3%A9forme-les-femmes-pourraient-transmettre-leur-nationalit%C3%A9-%C3%A0-leurs-enfants",
-     "dateMs": 1796254021000
+     "lien": "https://www.rfi.fr/fr/afrique/20261204-d%C3%A9fense-trois-g%C3%A9ants-isra%C3%A9liens-de-l-armement-apportent-leur-soutien-aux-ambitions-du-maroc-dans-le-secteur",
+     "dateMs": 1796356269000
     },
     {
-     "titre": "Italie: la dépression des travailleuses domestiques venues des pays de l'Est dit le «syndrome italien»",
+     "titre": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/reportage-international/20261202-italie-la-d%C3%A9pression-des-travailleuses-domestiques-venues-des-pays-de-l-est-dit-le-syndrome-italien",
-     "dateMs": 1796254020000
+     "lien": "https://www.rfi.fr/fr/afrique/20261204-un-an-apr%C3%A8s-sa-ratification-o%C3%B9-en-est-l-accord-de-paix-entre-le-rwanda-et-la-rdc",
+     "dateMs": 1796356260000
     },
     {
-     "titre": "Outre-mer: des politiques publiques inadaptées face aux violences faites aux enfants",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/reportage-france/20261202-outre-mer-des-politiques-publiques-inadapt%C3%A9es-face-aux-violences-faites-aux-enfants",
-     "dateMs": 1796253992000
+     "titre": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796355576000
+    },
+    {
+     "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+     "dateMs": 1796354676000
+    },
+    {
+     "titre": "Scandale bancaire au Paraguay : une deuxième phase de restitution de fonds commence",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-paraguay-ueno-scandale-bancaire-deuxieme-phase-restitution-fonds",
+     "dateMs": 1796348592000
     }
    ]
   }
