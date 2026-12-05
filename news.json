@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-04T05:27:45+00:00",
- "genereMs": 1796362063574,
+ "genere": "2026-12-05T13:38:14+00:00",
+ "genereMs": 1796477892152,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "\"Alice\" : la première réalisatrice de l'histoire ressuscitée dans une captivante fresque sur les débuts du 7e art",
+     "titre": "Un mort et 4 blessés après un \"feu de joie\" à Marseille",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796361002000
+     "lien": "https://www.franceinfo.fr/marseille/un-mort-et-4-blesses-apres-un-feu-de-joie-a-marseille_8316192.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796475569000
     },
     {
-     "titre": "« La dure réalité des banlieues »… Dans l’académie de Créteil, ados et profs dénoncent des contrôles au faciès",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4267369-20261204-dure-realite-banlieues-academie-creteil-ados-profs-denoncent-controles-facies?at_medium=display&at_campaign=149",
-     "dateMs": 1796360557000
-    },
-    {
-     "titre": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
-     "dateMs": 1796360439000
-    },
-    {
-     "titre": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
-     "dateMs": 1796360409000
-    },
-    {
-     "titre": "Pourquoi le résultat de l'appel d'offres de la Ligue 1 est un moment charnière pour le football français",
+     "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796360403000
+     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796475193000
     },
     {
-     "titre": "\"Je ne vous dirai pas qui étaient mes monstres, ce n'est pas la peine d'insister\" : Jean-Pierre Jeunet de retour au cinéma avec \"Changer l'eau des fleurs\"",
+     "titre": "Première victoire de la saison pour Julia Simon, sur la poursuite d'Hochfilzen, Océane Michelon récupère le dossard de leader de la Coupe du monde",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-je-ne-vous-dirai-pas-qui-etaient-mes-monstres-ce-n-est-pas-la-peine-d-insister-jean-pierre-jeunet-de-retour-au-cinema-avec-changer-l-eau-des-fleurs_8310885.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796360402000
+     "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/imperiale-julia-simon-remporte-la-poursuite-d-hochfilzen-sur-la-coupe-du-monde-de-biathlon_8316102.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796475033000
     },
     {
-     "titre": "\"On me répétait que ça ne marcherait jamais\" : on vous raconte la naissance en 1987 du Téléthon, qui a bien failli ne jamais voir le jour",
+     "titre": "À Vannes, le banquet du Canon français placé sous haute sécurité",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796359851000
+     "lien": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796474242000
     },
     {
-     "titre": "Guadeloupe : des manifestants tentent d’empêcher Jordan Bardella de se rendre sur un plateau de télévision",
+     "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
-     "dateMs": 1796359282000
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
+     "dateMs": 1796474064000
     },
     {
-     "titre": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
+     "titre": "Le report du sommet Turquie-Afrique prévu à Tripoli révèle les limites de la diplomatie d’influence d’Ankara",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
-     "dateMs": 1796359204000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
+     "dateMs": 1796473809000
     },
     {
-     "titre": "Guerre en Ukraine : « J’ai eu de la chance »… Après sept ans dans les prisons russes, il témoigne pour les autres",
+     "titre": "Biathlon : Julia Simon remporte la poursuite de Hochfilzen, Océane Michelon prend le dossard jaune",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4267375-20261204-guerre-ukraine-chance-apres-sept-ans-prisons-russes-temoigne-autres?at_medium=display&at_campaign=149",
-     "dateMs": 1796357256000
+     "lien": "https://www.20minutes.fr/sport/4268044-20261205-biathlon-julia-simon-remporte-poursuite-hochfilzen-oceane-michelon-prend-dossard-jaune?at_medium=display&at_campaign=149",
+     "dateMs": 1796473174000
     },
     {
-     "titre": "Violences lors du match OM-Sofia : Un supporteur marseillais, qui a admis avoir donné des coups, mis en examen",
+     "titre": "Guerre en Ukraine : L’UE évoque des « crimes de guerre » après les frappes russes contre les civils",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4267748-20261203-violences-lors-match-om-sofia-supporteur-marseillais-admis-avoir-donne-coups-mis-examen?at_medium=display&at_campaign=149",
-     "dateMs": 1796328347000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4268043-20261205-guerre-ukraine-ue-evoque-crimes-guerre-apres-frappes-russes-contre-civils?at_medium=display&at_campaign=149",
+     "dateMs": 1796472244000
     },
     {
-     "titre": "Etats-Unis : Les corps de quatre femmes disparues depuis dix ans retrouvées dans le garage d’un homme décédé",
+     "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+     "dateMs": 1796470971000
+    },
+    {
+     "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
+     "dateMs": 1796468565000
+    },
+    {
+     "titre": "Angèle va chanter « Ta reine » avec Maud à la Star Academy… Les représentations lesbiennes à la télé font du bien",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/etats-unis/4267747-20261203-etats-unis-corps-quatre-femmes-disparues-depuis-dix-ans-retrouvees-garage-homme-decede?at_medium=display&at_campaign=149",
-     "dateMs": 1796326179000
+     "lien": "https://www.20minutes.fr/arts-stars/television/4267601-20261205-angele-va-chanter-reine-maud-star-academy-representations-lesbiennes-tele-font-bien?at_medium=display&at_campaign=149",
+     "dateMs": 1796466757000
+    },
+    {
+     "titre": "Meta supprime 1,8 million de comptes de « sextorsion » au Nigeria et en Côte d’Ivoire",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/high-tech/by-the-web/4268026-20261205-meta-supprime-1-8-million-comptes-sextorsion-nigeria-cote-ivoire?at_medium=display&at_campaign=149",
+     "dateMs": 1796466657000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes",
-     "dateMs": 1796361548000
-    },
-    {
-     "titre": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796361030000
-    },
-    {
-     "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-     "dateMs": 1796360435000
-    },
-    {
-     "titre": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
-     "dateMs": 1796360422000
-    },
-    {
-     "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796359128000
-    },
-    {
-     "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
-     "dateMs": 1796359043000
-    },
-    {
-     "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796358151000
-    },
-    {
-     "titre": "Défense: trois géants israéliens de l'armement apportent leur soutien aux ambitions du Maroc dans le secteur",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261204-d%C3%A9fense-trois-g%C3%A9ants-isra%C3%A9liens-de-l-armement-apportent-leur-soutien-aux-ambitions-du-maroc-dans-le-secteur",
-     "dateMs": 1796356269000
-    },
-    {
-     "titre": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261204-un-an-apr%C3%A8s-sa-ratification-o%C3%B9-en-est-l-accord-de-paix-entre-le-rwanda-et-la-rdc",
-     "dateMs": 1796356260000
-    },
-    {
-     "titre": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796355576000
-    },
-    {
-     "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+     "titre": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-     "dateMs": 1796354676000
+     "lien": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
+     "dateMs": 1796476270000
     },
     {
-     "titre": "Scandale bancaire au Paraguay : une deuxième phase de restitution de fonds commence",
+     "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+     "dateMs": 1796475607000
+    },
+    {
+     "titre": "Japon: alcool, sorties... les militaires américains à Okinawa soumis à un régime drastique",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-japon-alcool-sorties-les-militaires-am%C3%A9ricains-%C3%A0-okinawa-soumis-%C3%A0-un-r%C3%A9gime-drastique",
+     "dateMs": 1796474587000
+    },
+    {
+     "titre": "🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-paraguay-ueno-scandale-bancaire-deuxieme-phase-restitution-fonds",
-     "dateMs": 1796348592000
+     "lien": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
+     "dateMs": 1796474535000
+    },
+    {
+     "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796473719000
+    },
+    {
+     "titre": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796472435000
+    },
+    {
+     "titre": "Chine: plus d'une vingtaine de morts dans l'incendie d'un tunnel autoroutier dans l'est du pays",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-chine-une-vingtaine-de-morts-dans-l-incendie-d-un-tunnel-autoroutier-dans-l-est-du-pays",
+     "dateMs": 1796472170000
+    },
+    {
+     "titre": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796471171000
+    },
+    {
+     "titre": "Ouganda : inquiétude après la disparition d'une militante",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
+     "dateMs": 1796468620000
+    },
+    {
+     "titre": "Tunisie : le débat sur la congélation des ovocytes",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
+     "dateMs": 1796468556000
+    },
+    {
+     "titre": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796468380000
+    },
+    {
+     "titre": "Pakistan: plusieurs morts dans l'attaque d'une mine suivie d'une prise d'otages au Baloutchistan",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan",
+     "dateMs": 1796466534000
     }
    ]
   }
