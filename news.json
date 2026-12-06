@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-05T13:38:14+00:00",
- "genereMs": 1796477892152,
+ "genere": "2026-12-06T13:49:30+00:00",
+ "genereMs": 1796564968772,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Un mort et 4 blessés après un \"feu de joie\" à Marseille",
+     "titre": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/marseille/un-mort-et-4-blesses-apres-un-feu-de-joie-a-marseille_8316192.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796475569000
+     "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796564122000
     },
     {
-     "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+     "titre": "En offrant le bronze au relais français du 4x100 m 4 nages, Marchand et Grousset s’imposent comme un duo majeur",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/natation/4268139-20261206-offrant-bronze-relais-francais-4x100-4-nages-marchand-grousset-imposent-comme-duo-majeur?at_medium=display&at_campaign=149",
+     "dateMs": 1796563293000
+    },
+    {
+     "titre": "A Lyon, le préfet annonce saisir la justice pour une banderole xénophobe appelant à « remigrer » les « violeurs étrangers », en pleine Fête des lumières",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/06/a-lyon-le-prefet-annonce-saisir-la-justice-pour-une-banderole-xenophobe-appelant-a-remigrer-les-violeurs-etrangers-en-pleine-fete-des-lumieres_6818817_3224.html",
+     "dateMs": 1796563004000
+    },
+    {
+     "titre": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+     "dateMs": 1796561346000
+    },
+    {
+     "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796475193000
+     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796560801000
     },
     {
-     "titre": "Première victoire de la saison pour Julia Simon, sur la poursuite d'Hochfilzen, Océane Michelon récupère le dossard de leader de la Coupe du monde",
+     "titre": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+     "dateMs": 1796560776000
+    },
+    {
+     "titre": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/imperiale-julia-simon-remporte-la-poursuite-d-hochfilzen-sur-la-coupe-du-monde-de-biathlon_8316102.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796475033000
+     "lien": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796560321000
     },
     {
-     "titre": "À Vannes, le banquet du Canon français placé sous haute sécurité",
+     "titre": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796474242000
+     "lien": "https://www.franceinfo.fr/sports/foot/robert-nouzaret-ancien-joueur-et-entraineur-de-foot-est-decede-a-l-age-de-83-ans_8317104.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796560217000
     },
     {
-     "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+     "titre": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
-     "dateMs": 1796474064000
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
+     "dateMs": 1796559368000
     },
     {
-     "titre": "Le report du sommet Turquie-Afrique prévu à Tripoli révèle les limites de la diplomatie d’influence d’Ankara",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
-     "dateMs": 1796473809000
-    },
-    {
-     "titre": "Biathlon : Julia Simon remporte la poursuite de Hochfilzen, Océane Michelon prend le dossard jaune",
+     "titre": "EN DIRECT Biathlon : Fillon-Maillet prolonge l'oeuvre de Fabien Claude... Suivez la course avec nous...",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/4268044-20261205-biathlon-julia-simon-remporte-poursuite-hochfilzen-oceane-michelon-prend-dossard-jaune?at_medium=display&at_campaign=149",
-     "dateMs": 1796473174000
+     "lien": "https://www.20minutes.fr/sport/biathlon/4267932-20261206-direct-biathlon-eric-perrot-francais-chasse-norvegiens-relais-suivez-course?at_medium=display&at_campaign=149",
+     "dateMs": 1796554957000
     },
     {
-     "titre": "Guerre en Ukraine : L’UE évoque des « crimes de guerre » après les frappes russes contre les civils",
+     "titre": "« La laïcité ce n’est pas nier la foi… », Bally Bagayoko allume les bougies de Hanoukka aux côtés de la communauté juive",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4268043-20261205-guerre-ukraine-ue-evoque-crimes-guerre-apres-frappes-russes-contre-civils?at_medium=display&at_campaign=149",
-     "dateMs": 1796472244000
+     "lien": "https://www.20minutes.fr/politique/4268129-20261206-laicite-nier-foi-bally-bagayoko-allume-bougies-hanoukka-cotes-communaute-juive?at_medium=display&at_campaign=149",
+     "dateMs": 1796554026000
     },
     {
-     "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
-     "dateMs": 1796470971000
-    },
-    {
-     "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
-     "dateMs": 1796468565000
-    },
-    {
-     "titre": "Angèle va chanter « Ta reine » avec Maud à la Star Academy… Les représentations lesbiennes à la télé font du bien",
+     "titre": "Paris rend hommage à Malik Oussekine en rebaptisant une avenue au nom de l’étudiant tué par la police",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/television/4267601-20261205-angele-va-chanter-reine-maud-star-academy-representations-lesbiennes-tele-font-bien?at_medium=display&at_campaign=149",
-     "dateMs": 1796466757000
-    },
-    {
-     "titre": "Meta supprime 1,8 million de comptes de « sextorsion » au Nigeria et en Côte d’Ivoire",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/high-tech/by-the-web/4268026-20261205-meta-supprime-1-8-million-comptes-sextorsion-nigeria-cote-ivoire?at_medium=display&at_campaign=149",
-     "dateMs": 1796466657000
+     "lien": "https://www.20minutes.fr/societe/4268128-20261206-paris-rend-hommage-malik-oussekine-rebaptisant-avenue-nom-etudiant-tue-police?at_medium=display&at_campaign=149",
+     "dateMs": 1796552293000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
-     "dateMs": 1796476270000
-    },
-    {
-     "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
+     "titre": "Israël : un étudiant et militant palestinien écroué sans inculpation à Jérusalem malgré une vague d’indignation",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
-     "dateMs": 1796475607000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/06/israel-un-etudiant-et-militant-palestinien-ecroue-sans-inculpation-a-jerusalem-malgre-une-vague-d-indignation_6818819_3210.html",
+     "dateMs": 1796563958000
     },
     {
-     "titre": "Japon: alcool, sorties... les militaires américains à Okinawa soumis à un régime drastique",
+     "titre": "Surfer dies in shark attack in eastern Australia",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796563481000
+    },
+    {
+     "titre": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-japon-alcool-sorties-les-militaires-am%C3%A9ricains-%C3%A0-okinawa-soumis-%C3%A0-un-r%C3%A9gime-drastique",
-     "dateMs": 1796474587000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
+     "dateMs": 1796562470000
     },
     {
-     "titre": "🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
-     "dateMs": 1796474535000
-    },
-    {
-     "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "titre": "One year on from Bondi Beach shooting, Australia remembers",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796473719000
+     "lien": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796562265000
     },
     {
-     "titre": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796472435000
-    },
-    {
-     "titre": "Chine: plus d'une vingtaine de morts dans l'incendie d'un tunnel autoroutier dans l'est du pays",
+     "titre": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-chine-une-vingtaine-de-morts-dans-l-incendie-d-un-tunnel-autoroutier-dans-l-est-du-pays",
-     "dateMs": 1796472170000
+     "lien": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
+     "dateMs": 1796560392000
     },
     {
-     "titre": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796471171000
-    },
-    {
-     "titre": "Ouganda : inquiétude après la disparition d'une militante",
+     "titre": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
-     "dateMs": 1796468620000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
+     "dateMs": 1796559914000
     },
     {
-     "titre": "Tunisie : le débat sur la congélation des ovocytes",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
-     "dateMs": 1796468556000
-    },
-    {
-     "titre": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "titre": "Hamas military chief killed in overnight Gaza strike",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796468380000
+     "lien": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796559422000
     },
     {
-     "titre": "Pakistan: plusieurs morts dans l'attaque d'une mine suivie d'une prise d'otages au Baloutchistan",
+     "titre": "Chicago Med star Marlyne Barrett dies aged 48",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796558992000
+    },
+    {
+     "titre": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan",
-     "dateMs": 1796466534000
+     "lien": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+     "dateMs": 1796558766000
+    },
+    {
+     "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+     "dateMs": 1796557876000
+    },
+    {
+     "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+     "dateMs": 1796557315000
+    },
+    {
+     "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+     "dateMs": 1796557188000
     }
    ]
   }
