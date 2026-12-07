@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-06T13:49:30+00:00",
- "genereMs": 1796564968772,
+ "genere": "2026-12-07T15:58:15+00:00",
+ "genereMs": 1796659093868,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
+     "titre": "Mobilisation des lycéens et étudiants : Sébastien Lecornu annonce 30 000 nouvelles places et 100 000 boursiers supplémentaires dans le supérieur dès l'année prochaine",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796564122000
+     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796658409000
     },
     {
-     "titre": "En offrant le bronze au relais français du 4x100 m 4 nages, Marchand et Grousset s’imposent comme un duo majeur",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/natation/4268139-20261206-offrant-bronze-relais-francais-4x100-4-nages-marchand-grousset-imposent-comme-duo-majeur?at_medium=display&at_campaign=149",
-     "dateMs": 1796563293000
-    },
-    {
-     "titre": "A Lyon, le préfet annonce saisir la justice pour une banderole xénophobe appelant à « remigrer » les « violeurs étrangers », en pleine Fête des lumières",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/06/a-lyon-le-prefet-annonce-saisir-la-justice-pour-une-banderole-xenophobe-appelant-a-remigrer-les-violeurs-etrangers-en-pleine-fete-des-lumieres_6818817_3224.html",
-     "dateMs": 1796563004000
-    },
-    {
-     "titre": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
-     "dateMs": 1796561346000
-    },
-    {
-     "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
+     "titre": "Quels partis soutiennent Gadi Eisenkot pour succéder au Premier ministre israélien, Benyamin Nétanyahou ?",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796560801000
+     "lien": "https://www.franceinfo.fr/monde/israel/quels-partis-soutiennent-gadi-eisenkot-pour-succeder-au-premier-ministre-israelien-benyamin-netanyahou_8317890.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796657686000
     },
     {
-     "titre": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+     "titre": "Golden Globes : « L’Odyssée », de Christopher Nolan, s’impose comme le grand favori avec neuf nominations",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
-     "dateMs": 1796560776000
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/07/golden-globes-l-odyssee-de-christopher-nolan-s-impose-comme-le-grand-favori-avec-neuf-nominations_6819133_3246.html",
+     "dateMs": 1796657665000
     },
     {
-     "titre": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
+     "titre": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796560321000
+     "lien": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796657476000
     },
     {
-     "titre": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/foot/robert-nouzaret-ancien-joueur-et-entraineur-de-foot-est-decede-a-l-age-de-83-ans_8317104.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796560217000
+     "titre": "Vous craignez les discussions (disputes) politiques lors du réveillon de Noël ? Racontez-nous",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4268412-20261207-craignez-discussions-disputes-politiques-lors-reveillon-noel-racontez?at_medium=display&at_campaign=149",
+     "dateMs": 1796657038000
     },
     {
-     "titre": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
+     "titre": "Refus de mariage à Béziers : le ressortissant algérien porte plainte contre Gérald Darmanin et Hugues Moutouh",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
-     "dateMs": 1796559368000
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/07/refus-de-mariage-a-beziers-le-ressortissant-algerien-porte-plainte-contre-gerald-darmanin-et-hugues-moutouh_6819131_3224.html",
+     "dateMs": 1796657013000
     },
     {
-     "titre": "EN DIRECT Biathlon : Fillon-Maillet prolonge l'oeuvre de Fabien Claude... Suivez la course avec nous...",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/biathlon/4267932-20261206-direct-biathlon-eric-perrot-francais-chasse-norvegiens-relais-suivez-course?at_medium=display&at_campaign=149",
-     "dateMs": 1796554957000
+     "titre": "\"Le regard glaçant, fixe, vide\" : un photographe raconte sa rencontre avec Francis Heaulme",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/faits-divers/le-regard-glacant-fixe-vide-un-photographe-raconte-sa-rencontre-avec-francis-heaulme_8318394.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796656837000
     },
     {
-     "titre": "« La laïcité ce n’est pas nier la foi… », Bally Bagayoko allume les bougies de Hanoukka aux côtés de la communauté juive",
+     "titre": "Après la mort de Francis Heaulme, la « colère » de la fille d’une vraisemblable victime oubliée",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4268129-20261206-laicite-nier-foi-bally-bagayoko-allume-bougies-hanoukka-cotes-communaute-juive?at_medium=display&at_campaign=149",
-     "dateMs": 1796554026000
+     "lien": "https://www.20minutes.fr/faits_divers/4268439-20261207-apres-mort-francis-heaulme-colere-fille-vraisemblable-victime-oubliee?at_medium=display&at_campaign=149",
+     "dateMs": 1796655283000
     },
     {
-     "titre": "Paris rend hommage à Malik Oussekine en rebaptisant une avenue au nom de l’étudiant tué par la police",
+     "titre": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+     "dateMs": 1796655116000
+    },
+    {
+     "titre": "Disparition du vol MH370 : Ces autres avions qui se sont mystérieusement volatilisés",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4268128-20261206-paris-rend-hommage-malik-oussekine-rebaptisant-avenue-nom-etudiant-tue-police?at_medium=display&at_campaign=149",
-     "dateMs": 1796552293000
+     "lien": "https://www.20minutes.fr/monde/diaporama-4268348-disparition-vol-mh370-autres-mysterieusement-volatilises?at_medium=display&at_campaign=149",
+     "dateMs": 1796654799000
+    },
+    {
+     "titre": "Etats-Unis : vif émoi après le tabassage à mort d’un immigré chinois à New York, trois adolescents arrêtés",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/etats-unis-vif-emoi-apres-le-tabassage-a-mort-d-un-immigre-chinois-a-new-york-trois-adolescents-arretes_6819124_3210.html",
+     "dateMs": 1796654378000
+    },
+    {
+     "titre": "Qui est Michel Bosio, l’homme qui a giflé Vincent Bolloré en mémoire de Michel Rocard ?",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4268430-20261207-michel-bosio-homme-gifle-vincent-bollore-memoire-michel-rocard?at_medium=display&at_campaign=149",
+     "dateMs": 1796652557000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Israël : un étudiant et militant palestinien écroué sans inculpation à Jérusalem malgré une vague d’indignation",
+     "titre": "Places supplémentaires, boursiers : les annonces de Lecornu pour les lycéens et les étudiants",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants",
+     "dateMs": 1796658088000
+    },
+    {
+     "titre": "Qui est Gadi Eisenkot, le général imperturbable prêt à détrôner Netanyahu ?",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-qui-est-gadi-eisenkot-le-g%C3%A9n%C3%A9ral-imperturbable-pr%C3%AAt-%C3%A0-d%C3%A9tr%C3%B4ner-netanyahu",
+     "dateMs": 1796657714000
+    },
+    {
+     "titre": "Anaïs Rosso et Gally Garvey : chanter l'amour et les racines congolaises",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261207-ana%C3%AFs-rosso-et-gally-garvey-chanter-l-amour-et-les-racines-congolaises",
+     "dateMs": 1796657636000
+    },
+    {
+     "titre": "Bolloré giflé avant l'ouverture de son procès pour corruption en Afrique",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-bollor%C3%A9-gifl%C3%A9-avant-l-ouverture-de-son-proc%C3%A8s-pour-corruption-en-afrique",
+     "dateMs": 1796657004000
+    },
+    {
+     "titre": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796656867000
+    },
+    {
+     "titre": "Dans « Mes mains, pleines de sang », Claude Askolovitch raconte son déchirement intime face aux exactions d’Israël en Palestine",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/israel-un-etudiant-et-militant-palestinien-ecroue-sans-inculpation-a-jerusalem-malgre-une-vague-d-indignation_6818819_3210.html",
-     "dateMs": 1796563958000
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/07/dans-mes-mains-pleines-de-sang-claude-askolovitch-raconte-son-dechirement-intime-face-aux-exactions-d-israel-en-palestine_6819128_3232.html",
+     "dateMs": 1796655606000
     },
     {
-     "titre": "Surfer dies in shark attack in eastern Australia",
+     "titre": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796563481000
+     "lien": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796655045000
     },
     {
-     "titre": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
+     "titre": "Procès Bolloré: qui est Michel Bosio, l'homme qui a giflé le milliardaire à son arrivée au tribunal de Paris?",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
-     "dateMs": 1796562470000
+     "lien": "https://www.rfi.fr/fr/france/20261207-proc%C3%A8s-bollor%C3%A9-qui-est-michel-bosio-l-homme-qui-a-gifl%C3%A9-le-milliardaire-%C3%A0-son-arriv%C3%A9e-au-tribunal-de-paris",
+     "dateMs": 1796654521000
     },
     {
-     "titre": "One year on from Bondi Beach shooting, Australia remembers",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796562265000
-    },
-    {
-     "titre": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
-     "dateMs": 1796560392000
-    },
-    {
-     "titre": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
-     "dateMs": 1796559914000
-    },
-    {
-     "titre": "Hamas military chief killed in overnight Gaza strike",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796559422000
-    },
-    {
-     "titre": "Chicago Med star Marlyne Barrett dies aged 48",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796558992000
-    },
-    {
-     "titre": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
-     "dateMs": 1796558766000
-    },
-    {
-     "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
-     "dateMs": 1796557876000
-    },
-    {
-     "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
-     "dateMs": 1796557315000
-    },
-    {
-     "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+     "titre": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
-     "dateMs": 1796557188000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
+     "dateMs": 1796653632000
+    },
+    {
+     "titre": "Ouganda: les funérailles de Jose Chameleone ciblées par la désinformation",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261207-ouganda-les-fun%C3%A9railles-de-jose-chameleone-cibl%C3%A9es-par-la-d%C3%A9sinformation",
+     "dateMs": 1796652199000
+    },
+    {
+     "titre": "Gambie: Adama Barrow réélu président plus difficilement qu’en 2021, mais sans grande contestation",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261207-gambie-adama-barrow-r%C3%A9%C3%A9lu-pr%C3%A9sident-plus-difficilement-qu-en-2021-mais-sans-grande-contestation",
+     "dateMs": 1796651437000
+    },
+    {
+     "titre": "Espagne: Santiago Abascal, le tribun de Vox devenu indispensable à la droite",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261207-espagne-santiago-abascal-le-tribun-de-vox-devenu-indispensable-%C3%A0-la-droite",
+     "dateMs": 1796651169000
     }
    ]
   }
