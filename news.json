@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-08T15:47:54+00:00",
- "genereMs": 1796744871980,
+ "genere": "2026-12-09T18:15:26+00:00",
+ "genereMs": 1796840124852,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Le Premier ministre déclenche l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796744709000
-    },
-    {
-     "titre": "Le mystère de l’avion américain qui s’est posé deux fois à Moscou en trois jours",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/russie/4268695-20261208-mystere-avion-americain-pose-deux-fois-moscou-trois-jours?at_medium=display&at_campaign=149",
-     "dateMs": 1796744172000
-    },
-    {
-     "titre": "Le Samu de Grenoble lance un appel auprès des étudiants en médecine pour renforcer son service de régulation médicale",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sante/hopital/le-samu-de-grenoble-lance-un-appel-aupres-des-etudiants-en-medecine-pour-renforcer-son-service-de-regulation-medicale_8320299.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796744057000
-    },
-    {
-     "titre": "L'homme à l'origine du fond d'écran le plus célèbre du monde est mort",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/microsoft/l-homme-a-l-origine-du-fond-d-ecran-le-plus-celebre-du-monde-est-mort_8320146.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796743577000
-    },
-    {
-     "titre": "Deux salariés de l’OGC Nice condamnés à quatre mois de prison avec sursis pour avoir proféré des propos racistes en marge du match contre l’OM",
+     "titre": "En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que six jours de trésorerie",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/08/deux-salaries-de-l-ogc-nice-condamnes-a-quatre-mois-de-prison-avec-sursis-pour-avoir-profere-des-propos-racistes-en-marge-du-match-contre-l-om_6819507_3242.html",
-     "dateMs": 1796743531000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-afrique-du-sud-la-decrepitude-de-johannesburg-qui-ne-possede-plus-que-six-jours-de-tresorerie_6819828_3212.html",
+     "dateMs": 1796839209000
     },
     {
-     "titre": "\"C'est beaucoup d'émotion\", se félicite le maire de Creys-Mépieu, en Isère, qui va accueillir une nouvelle paire de réacteurs nucléaires EPR2",
+     "titre": "Loire-Atlantique : Un jeune de 16 ans tué par balles à Saint-Nazaire",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/faits_divers/4268996-20261209-loire-atlantique-jeune-16-ans-tue-balles-saint-nazaire?at_medium=display&at_campaign=149",
+     "dateMs": 1796838416000
+    },
+    {
+     "titre": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
+     "dateMs": 1796838352000
+    },
+    {
+     "titre": "L’enveloppe de MaPrimeRénov’ rabotée de 30 % en 2027, soit d’1,8 milliard d’euros",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/economie/4268992-20261209-enveloppe-maprimerenov-rabotee-30-2027-1-8-milliard-euros?at_medium=display&at_campaign=149",
+     "dateMs": 1796837936000
+    },
+    {
+     "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+     "dateMs": 1796837836000
+    },
+    {
+     "titre": "En Allemagne, Friedrich Merz exclut la levée du cordon sanitaire réclamée par l’extrême droite",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-allemagne-friedrich-mertz-exclut-la-levee-du-cordon-sanitaire-reclamee-par-l-extreme-droite_6819825_3210.html",
+     "dateMs": 1796837731000
+    },
+    {
+     "titre": "Traité d'\"hypocrite\" par Elon Musk, Lewis Hamilton tacle le milliardaire et son \"tas d'argent clairement mal réparti\"",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/c-est-beaucoup-d-emotion-se-felicite-le-maire-de-creys-mepieu-en-isere-qui-va-accueillir-une-nouvelle-paire-de-reacteurs-nucleaires-epr2_8320263.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796743212000
+     "lien": "https://www.franceinfo.fr/sports/auto-moto/lewis-hamilton/traite-d-hypocrite-par-elon-musk-lewis-hamilton-tacle-le-milliardaire-et-son-tas-d-argent-clairement-mal-reparti_8322012.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796836681000
     },
     {
-     "titre": "Secret Santa et flemme de l’enfer… Les fêtes d’entreprise vous angoissent ? Racontez-nous !",
+     "titre": "Air France recrute 1 200 mécaniciennes pour la maintenance de ses avions",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/economie/emploi/air-france-recrute-1-200-mecaniciennes-pour-la-maintenance-de-ses-avions_8322117.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796836534000
+    },
+    {
+     "titre": "Enquête sur la mort de Morgane : Pourquoi la douleur des femmes est souvent sous-estimée en médecine ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4268689-20261208-secret-santa-flemme-enfer-fetes-entreprise-angoissent-racontez?at_medium=display&at_campaign=149",
-     "dateMs": 1796742943000
+     "lien": "https://www.20minutes.fr/sante/4268819-20261209-enquete-mort-morgane-pourquoi-douleur-femmes-souvent-sous-estimee-medecine?at_medium=display&at_campaign=149",
+     "dateMs": 1796836462000
     },
     {
-     "titre": "A Nîmes, un hommage rendu à Valentin, tué à coups de couteau : « Nous ne devons ni nous résigner à la violence ni nous habituer à l’inacceptable »",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/08/a-nimes-un-hommage-rendu-a-valentin-tue-a-coups-de-couteau-nous-ne-devons-ni-nous-resigner-a-la-violence-ni-nous-habituer-a-l-inacceptable_6819504_3224.html",
-     "dateMs": 1796742156000
+     "titre": "Présidentielle : comment Radio France enquête sur les ingérences étrangères sans donner de visibilité aux infox",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/vrai-ou-fake/presidentielle-comment-franceinfo-enquete-sur-les-ingerences-etrangeres-sans-donner-de-visibilite-aux-infox_8322009.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796836132000
     },
     {
-     "titre": "« Nina Roza » : un voyage entre deux mondes et deux identités",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/culture/article/2026/12/08/nina-roza-un-voyage-entre-deux-mondes-et-deux-identites_6819502_3246.html",
-     "dateMs": 1796742014000
+     "titre": "Vous fêtez Noël entre amis et non en famille ? Racontez-nous pourquoi",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/decouverte/noel/appel-a-temoignages-vous-fetez-noel-entre-amis-et-non-en-famille-racontez-nous-pourquoi_8321904.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796835958000
     },
     {
-     "titre": "Aston Villa-PSG : face aux blessures de Doué et Kvaratskhelia, Paris s’interroge sur le recrutement d’un nouvel ailier",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/08/le-psg-doit-il-recruter-un-nouvel-ailier-le-debat-qui-anime-le-club-apres-les-blessures-de-ses-stars-kvaratskhelia-et-doue_6819501_3242.html",
-     "dateMs": 1796742010000
-    },
-    {
-     "titre": "Cannes : Une dame âgée retrouvée morte abandonnée sur son balcon, son fils et sa fille écroués",
+     "titre": "Pourquoi la main aperçue dans l’ultime bande-annonce de la série « Harry Potter » emballe-t-elle autant les fans ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4268684-20261208-cannes-dame-agee-retrouvee-morte-abandonnee-balcon-fils-fille-ecroues?at_medium=display&at_campaign=149",
-     "dateMs": 1796741044000
-    },
-    {
-     "titre": "OM - Nice : Condamné pour ses propos racistes, Patrick Vallauri regrette « une boutade » en référence aux « Visiteurs »",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/ligue-1/4268680-20261208-om-nice-condamne-propos-racistes-patrick-vallauri-regrette-boutade-reference-visiteurs?at_medium=display&at_campaign=149",
-     "dateMs": 1796740456000
+     "lien": "https://www.20minutes.fr/arts-stars/television/4268892-20261209-pourquoi-main-apercue-ultime-bande-annonce-serie-harry-potter-emballe-autant-fans?at_medium=display&at_campaign=149",
+     "dateMs": 1796835431000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "RFI réunit artistes, historiens et œuvres dans le podcast \"Figures noires au musée du Louvre\"",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-rfi-r%C3%A9unit-artistes-historiens-et-%C5%93uvres-dans-le-podcast-figures-noires-au-mus%C3%A9e-du-louvre",
-     "dateMs": 1796744094000
-    },
-    {
-     "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796743688000
-    },
-    {
-     "titre": "Législatives au Cameroun : quel avenir pour le MRC ?",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-l%C3%A9gislatives-au-cameroun-quel-avenir-pour-le-mrc",
-     "dateMs": 1796743480000
-    },
-    {
-     "titre": "Au Nigeria, les violences dans l’État de Plateau relancent le débat sur l’insécurité",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-nigeria-les-violences-dans-l-%C3%A9tat-de-plateau-relancent-le-d%C3%A9bat-sur-l-ins%C3%A9curit%C3%A9",
-     "dateMs": 1796743301000
-    },
-    {
-     "titre": "En Israël, Eisenkot courtise les ultra-orthodoxes sur la question de la conscription",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-isra%C3%ABl-eisenkot-courtise-les-ultra-orthodoxes-sur-la-question-de-la-conscription",
-     "dateMs": 1796743144000
-    },
-    {
-     "titre": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796742992000
-    },
-    {
-     "titre": "Des déserteurs russes publient sur YouTube des guides de passage vers la Finlande",
+     "titre": "Inde: deux éléphants mobilisés pour traquer un tigre échappé d'un zoo du Tamil Nadu",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261208-des-d%C3%A9serteurs-russes-publient-sur-youtube-des-guides-de-passage-vers-la-finlande",
-     "dateMs": 1796742296000
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261209-inde-deux-%C3%A9l%C3%A9phants-mobilis%C3%A9s-pour-traquer-un-tigre-%C3%A9chapp%C3%A9-d-un-zoo-du-tamil-nadu",
+     "dateMs": 1796839467000
     },
     {
-     "titre": "Far right takes power in German state for first time since World War Two",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796742006000
+     "titre": "Afrique : Le continent concentre 95% des décès liés au paludisme",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-afrique-le-continent-concentre-95-des-d%C3%A9c%C3%A8s-li%C3%A9s-au-paludisme",
+     "dateMs": 1796838507000
     },
     {
-     "titre": "En Syrie, les zones d’ombre du Fonds souverain de l’après-Assad, entre fortunes de l’ancien régime et bouis-bouis de sandwich shawarma",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-zones-d-ombre-du-fonds-souverain-de-l-apres-assad-entre-fortunes-de-l-ancien-regime-et-bouis-bouis-de-sandwich-shawarma_6819500_3210.html",
-     "dateMs": 1796742003000
+     "titre": "Le chiffrement sur internet en danger",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
+     "dateMs": 1796838234000
     },
     {
-     "titre": "Les bénéfices des compagnies aériennes s'effondrent avec la flambée des prix du kérosène",
+     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/%C3%A9conomie/20261208-les-b%C3%A9n%C3%A9fices-des-compagnies-a%C3%A9riennes-s-effondrent-avec-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne",
-     "dateMs": 1796741922000
+     "lien": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
+     "dateMs": 1796838092000
     },
     {
-     "titre": "Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
-     "dateMs": 1796739988000
+     "titre": "Tunisie : le recul des droits des femmes inquiète les associations",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-tunisie-le-recul-des-droits-des-femmes-inqui%C3%A8te-les-associations",
+     "dateMs": 1796837818000
     },
     {
-     "titre": "L’élection d’Ulrich Siegmund, candidat du parti d’extrême droite AfD, premier ministre-président d’un Land depuis 1945",
+     "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html",
-     "dateMs": 1796739230000
+     "lien": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-france-a-livre-de-nouveaux-mirage-a-kiev_6818765_3210.html",
+     "dateMs": 1796836299000
+    },
+    {
+     "titre": "Paludisme : l'OMS dévoile son rapport sur l'évolution de la maladie",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-paludisme-l-oms-d%C3%A9voile-son-rapport-sur-l-%C3%A9volution-de-la-maladie",
+     "dateMs": 1796836268000
+    },
+    {
+     "titre": "Coupe du monde U17: les forces du Sénégal qui défie l’Espagne en demi-finale",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique-foot/20261209-coupe-du-monde-u17-les-forces-du-s%C3%A9n%C3%A9gal-qui-d%C3%A9fie-l-espagne-en-demi-finale",
+     "dateMs": 1796835499000
+    },
+    {
+     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
+     "dateMs": 1796835323000
+    },
+    {
+     "titre": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796835304000
+    },
+    {
+     "titre": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html",
+     "dateMs": 1796834876000
+    },
+    {
+     "titre": "Elephant grave offers rare glimpse into life of early humans",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796832916000
     }
    ]
   }
