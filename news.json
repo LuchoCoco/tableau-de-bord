@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-09T18:15:26+00:00",
- "genereMs": 1796840124852,
+ "genere": "2026-12-10T20:00:41+00:00",
+ "genereMs": 1796932839983,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que six jours de trésorerie",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-afrique-du-sud-la-decrepitude-de-johannesburg-qui-ne-possede-plus-que-six-jours-de-tresorerie_6819828_3212.html",
-     "dateMs": 1796839209000
-    },
-    {
-     "titre": "Loire-Atlantique : Un jeune de 16 ans tué par balles à Saint-Nazaire",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4268996-20261209-loire-atlantique-jeune-16-ans-tue-balles-saint-nazaire?at_medium=display&at_campaign=149",
-     "dateMs": 1796838416000
-    },
-    {
-     "titre": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
-     "dateMs": 1796838352000
-    },
-    {
-     "titre": "L’enveloppe de MaPrimeRénov’ rabotée de 30 % en 2027, soit d’1,8 milliard d’euros",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/economie/4268992-20261209-enveloppe-maprimerenov-rabotee-30-2027-1-8-milliard-euros?at_medium=display&at_campaign=149",
-     "dateMs": 1796837936000
-    },
-    {
-     "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
-     "dateMs": 1796837836000
-    },
-    {
-     "titre": "En Allemagne, Friedrich Merz exclut la levée du cordon sanitaire réclamée par l’extrême droite",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-allemagne-friedrich-mertz-exclut-la-levee-du-cordon-sanitaire-reclamee-par-l-extreme-droite_6819825_3210.html",
-     "dateMs": 1796837731000
-    },
-    {
-     "titre": "Traité d'\"hypocrite\" par Elon Musk, Lewis Hamilton tacle le milliardaire et son \"tas d'argent clairement mal réparti\"",
+     "titre": "Sécurité, retraites, services publics... Suivez \"L'Heure de vérité\" avec David Lisnard sur France 2",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/auto-moto/lewis-hamilton/traite-d-hypocrite-par-elon-musk-lewis-hamilton-tacle-le-milliardaire-et-son-tas-d-argent-clairement-mal-reparti_8322012.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796836681000
+     "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796931663000
     },
     {
-     "titre": "Air France recrute 1 200 mécaniciennes pour la maintenance de ses avions",
+     "titre": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/emploi/air-france-recrute-1-200-mecaniciennes-pour-la-maintenance-de-ses-avions_8322117.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796836534000
+     "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796931356000
     },
     {
-     "titre": "Enquête sur la mort de Morgane : Pourquoi la douleur des femmes est souvent sous-estimée en médecine ?",
+     "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796930940000
+    },
+    {
+     "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+     "dateMs": 1796930621000
+    },
+    {
+     "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1796929870000
+    },
+    {
+     "titre": "Guerre en Ukraine : Un Poutine sobre invite Zelensky à Moscou, la France franchement sceptique",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sante/4268819-20261209-enquete-mort-morgane-pourquoi-douleur-femmes-souvent-sous-estimee-medecine?at_medium=display&at_campaign=149",
-     "dateMs": 1796836462000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4269168-20261210-guerre-ukraine-poutine-sobre-invite-zelensky-moscou-france-franchement-sceptique?at_medium=display&at_campaign=149",
+     "dateMs": 1796928942000
     },
     {
-     "titre": "Présidentielle : comment Radio France enquête sur les ingérences étrangères sans donner de visibilité aux infox",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/vrai-ou-fake/presidentielle-comment-franceinfo-enquete-sur-les-ingerences-etrangeres-sans-donner-de-visibilite-aux-infox_8322009.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796836132000
+     "titre": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
+     "dateMs": 1796928537000
     },
     {
-     "titre": "Vous fêtez Noël entre amis et non en famille ? Racontez-nous pourquoi",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/decouverte/noel/appel-a-temoignages-vous-fetez-noel-entre-amis-et-non-en-famille-racontez-nous-pourquoi_8321904.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796835958000
+     "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
+     "dateMs": 1796927079000
     },
     {
-     "titre": "Pourquoi la main aperçue dans l’ultime bande-annonce de la série « Harry Potter » emballe-t-elle autant les fans ?",
+     "titre": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
+     "dateMs": 1796926679000
+    },
+    {
+     "titre": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/television/4268892-20261209-pourquoi-main-apercue-ultime-bande-annonce-serie-harry-potter-emballe-autant-fans?at_medium=display&at_campaign=149",
-     "dateMs": 1796835431000
+     "lien": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
+     "dateMs": 1796925422000
+    },
+    {
+     "titre": "EN DIRECT OL - Union Saint-Gilloise : Décimé, Lyon a besoin d’un succès face à des Belges invaincus depuis quatre mois… Suivez ce choc de C3 avec nous…",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4269081-20261210-direct-ol-union-saint-gilloise-decime-lyon-besoin-succes-face-belges-invaincus-depuis-quatre-mois-suivez-choc-c3?at_medium=display&at_campaign=149",
+     "dateMs": 1796923956000
+    },
+    {
+     "titre": "Bordeaux : Vingt ans de prison pour l’ex-instituteur jugé pour des abus sexuels sur ses élèves",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/justice/4269225-20261210-bordeaux-vingt-ans-prison-ex-instituteur-juge-abus-sexuels-eleves?at_medium=display&at_campaign=149",
+     "dateMs": 1796923263000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Inde: deux éléphants mobilisés pour traquer un tigre échappé d'un zoo du Tamil Nadu",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261209-inde-deux-%C3%A9l%C3%A9phants-mobilis%C3%A9s-pour-traquer-un-tigre-%C3%A9chapp%C3%A9-d-un-zoo-du-tamil-nadu",
-     "dateMs": 1796839467000
-    },
-    {
-     "titre": "Afrique : Le continent concentre 95% des décès liés au paludisme",
+     "titre": "Ginnette Kolinka, survivante d'Auschwitz, témoigne",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-afrique-le-continent-concentre-95-des-d%C3%A9c%C3%A8s-li%C3%A9s-au-paludisme",
-     "dateMs": 1796838507000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
+     "dateMs": 1796932038000
     },
     {
-     "titre": "Le chiffrement sur internet en danger",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
-     "dateMs": 1796838234000
-    },
-    {
-     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
-     "dateMs": 1796838092000
-    },
-    {
-     "titre": "Tunisie : le recul des droits des femmes inquiète les associations",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-tunisie-le-recul-des-droits-des-femmes-inqui%C3%A8te-les-associations",
-     "dateMs": 1796837818000
-    },
-    {
-     "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+     "titre": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-france-a-livre-de-nouveaux-mirage-a-kiev_6818765_3210.html",
-     "dateMs": 1796836299000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+     "dateMs": 1796931477000
     },
     {
-     "titre": "Paludisme : l'OMS dévoile son rapport sur l'évolution de la maladie",
+     "titre": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796930938000
+    },
+    {
+     "titre": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796930591000
+    },
+    {
+     "titre": "5 ans de guerre, quel cap pour Poutine ?",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-paludisme-l-oms-d%C3%A9voile-son-rapport-sur-l-%C3%A9volution-de-la-maladie",
-     "dateMs": 1796836268000
+     "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+     "dateMs": 1796928938000
     },
     {
-     "titre": "Coupe du monde U17: les forces du Sénégal qui défie l’Espagne en demi-finale",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique-foot/20261209-coupe-du-monde-u17-les-forces-du-s%C3%A9n%C3%A9gal-qui-d%C3%A9fie-l-espagne-en-demi-finale",
-     "dateMs": 1796835499000
+     "titre": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-dangote-annonce-68-milliards-de-dollars-d-investissement-en-afrique-d-ici-2030",
+     "dateMs": 1796928296000
     },
     {
-     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
-     "dateMs": 1796835323000
-    },
-    {
-     "titre": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796835304000
-    },
-    {
-     "titre": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
+     "titre": "Vladimir Poutine feint de répliquer à l’Europe : « Il ne faut pas nous traiter comme des citoyens de seconde zone »",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html",
-     "dateMs": 1796834876000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html",
+     "dateMs": 1796928016000
     },
     {
-     "titre": "Elephant grave offers rare glimpse into life of early humans",
+     "titre": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261210-angola-le-mpla-parti-au-pouvoir-d%C3%A9signe-manuel-homem-comme-candidat-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+     "dateMs": 1796926613000
+    },
+    {
+     "titre": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+     "dateMs": 1796925850000
+    },
+    {
+     "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+     "dateMs": 1796925831000
+    },
+    {
+     "titre": "Canada has been quietly building its first ever foreign spy service, Carney says",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796832916000
+     "lien": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796925661000
+    },
+    {
+     "titre": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1796923899000
     }
    ]
   }
