@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-10T20:00:41+00:00",
- "genereMs": 1796932839983,
+ "genere": "2026-12-11T21:14:29+00:00",
+ "genereMs": 1797023666875,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Sécurité, retraites, services publics... Suivez \"L'Heure de vérité\" avec David Lisnard sur France 2",
+     "titre": "Emmanuel Macron en Martinique : Suivez notre édition spéciale sur une exploitation agricole à la Trinité",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796931663000
+     "lien": "https://la1ere.franceinfo.fr/martinique/direct-video-emmanuel-macron-arrive-en-martinique-pour-lancer-sa-tournee-aux-antilles-suivez-ses-deplacements-et-ses-annonces-1766321.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797023276000
     },
     {
-     "titre": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
+     "titre": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796931356000
+     "lien": "https://www.franceinfo.fr/faits-divers/dans-les-hautes-pyrenees-quatre-plaintes-deposees-contre-une-enseignante-de-maternelle-soupconnee-de-viols-et-de-violence_8325888.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797020891000
     },
     {
-     "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+     "titre": "Réécoutez notre reportage avec le dernier infirmier libéral d'une zone prioritaire en Dordogne, lauréat 2026 du prix Varenne dans la catégorie radio",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796930940000
+     "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-deserts-medicaux-on-est-tout-seul-et-on-se-debrouille-tout-seul-deplore-le-dernier-infirmier-liberal-d-une-zone-prioritaire-en-dordogne_7657267.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797020776000
     },
     {
-     "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
-     "dateMs": 1796930621000
+     "titre": "Toulouse : La mise en service de la troisième ligne de métro reportée à 2030",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/toulouse/4269525-20261211-toulouse-mise-service-troisieme-ligne-metro-reportee-2030?at_medium=display&at_campaign=149",
+     "dateMs": 1797019107000
     },
     {
-     "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
+     "titre": "\"On ne fait que ça, il faut finir avant la fin de l'année\" : une loi contraint les communes à supprimer les places de stationnement situées avant un passage piéton",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1796929870000
+     "lien": "https://www.franceinfo.fr/societe/securite-routiere/on-ne-fait-que-ca-il-faut-finir-avant-la-fin-de-l-annee-une-loi-contraint-les-communes-a-supprimer-les-places-de-stationnement-situees-avant-un-passage-pieton_8325858.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797018663000
     },
     {
-     "titre": "Guerre en Ukraine : Un Poutine sobre invite Zelensky à Moscou, la France franchement sceptique",
+     "titre": "Football : L’ancien capitaine des Bleus Hugo Lloris raccroche les crampons",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4269168-20261210-guerre-ukraine-poutine-sobre-invite-zelensky-moscou-france-franchement-sceptique?at_medium=display&at_campaign=149",
-     "dateMs": 1796928942000
+     "lien": "https://www.20minutes.fr/sport/football/4269523-20261211-football-ancien-capitaine-bleus-hugo-lloris-raccroche-crampons?at_medium=display&at_campaign=149",
+     "dateMs": 1797018632000
     },
     {
-     "titre": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
+     "titre": "Le vapotage bientôt taxé dans toute l’Europe",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-     "dateMs": 1796928537000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+     "dateMs": 1797017065000
     },
     {
-     "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+     "titre": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
-     "dateMs": 1796927079000
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+     "dateMs": 1797016213000
     },
     {
-     "titre": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
+     "titre": "Les États-Unis ont envoyé un « avion renifleur » en Europe après l’explosion sur un site nucléaire russe",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/etats-unis/4269518-20261211-etats-unis-envoye-avion-renifleur-europe-apres-explosion-site-nucleaire-russe?at_medium=display&at_campaign=149",
+     "dateMs": 1797014783000
+    },
+    {
+     "titre": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
-     "dateMs": 1796926679000
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+     "dateMs": 1797014612000
     },
     {
-     "titre": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
+     "titre": "Guerre en Ukraine : La Russie déchaîne le feu, Poutine fait cadeau de deux trêves de Noël à Trump",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
-     "dateMs": 1796925422000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4269436-20261211-guerre-ukraine-russie-dechaine-feu-poutine-fait-cadeau-deux-treves-noel-trump?at_medium=display&at_campaign=149",
+     "dateMs": 1797014382000
     },
     {
-     "titre": "EN DIRECT OL - Union Saint-Gilloise : Décimé, Lyon a besoin d’un succès face à des Belges invaincus depuis quatre mois… Suivez ce choc de C3 avec nous…",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/ligue_europa/4269081-20261210-direct-ol-union-saint-gilloise-decime-lyon-besoin-succes-face-belges-invaincus-depuis-quatre-mois-suivez-choc-c3?at_medium=display&at_campaign=149",
-     "dateMs": 1796923956000
-    },
-    {
-     "titre": "Bordeaux : Vingt ans de prison pour l’ex-instituteur jugé pour des abus sexuels sur ses élèves",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/justice/4269225-20261210-bordeaux-vingt-ans-prison-ex-instituteur-juge-abus-sexuels-eleves?at_medium=display&at_campaign=149",
-     "dateMs": 1796923263000
+     "titre": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
+     "dateMs": 1797014365000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Ginnette Kolinka, survivante d'Auschwitz, témoigne",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
-     "dateMs": 1796932038000
-    },
-    {
-     "titre": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
-     "dateMs": 1796931477000
-    },
-    {
-     "titre": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "titre": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796930938000
+     "lien": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797023379000
     },
     {
-     "titre": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796930591000
-    },
-    {
-     "titre": "5 ans de guerre, quel cap pour Poutine ?",
+     "titre": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
-     "dateMs": 1796928938000
+     "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24",
+     "dateMs": 1797022094000
     },
     {
-     "titre": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+     "titre": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-dangote-annonce-68-milliards-de-dollars-d-investissement-en-afrique-d-ici-2030",
-     "dateMs": 1796928296000
+     "lien": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
+     "dateMs": 1797021456000
     },
     {
-     "titre": "Vladimir Poutine feint de répliquer à l’Europe : « Il ne faut pas nous traiter comme des citoyens de seconde zone »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html",
-     "dateMs": 1796928016000
+     "titre": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+     "dateMs": 1797020833000
     },
     {
-     "titre": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
+     "titre": "Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261210-angola-le-mpla-parti-au-pouvoir-d%C3%A9signe-manuel-homem-comme-candidat-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
-     "dateMs": 1796926613000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents",
+     "dateMs": 1797019318000
     },
     {
-     "titre": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-     "dateMs": 1796925850000
+     "titre": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
+     "dateMs": 1797017088000
     },
     {
-     "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
+     "titre": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
-     "dateMs": 1796925831000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+     "dateMs": 1797016525000
     },
     {
-     "titre": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "titre": "Eritreans flee to the mountains as military call-up intensifies",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796925661000
+     "lien": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797015378000
     },
     {
-     "titre": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1796923899000
+     "titre": "Prostitution des mineurs en France: un phénomène en pleine explosion",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/france/20261211-prostitution-des-mineurs-en-france-un-ph%C3%A9nom%C3%A8ne-en-pleine-explosion",
+     "dateMs": 1797015282000
+    },
+    {
+     "titre": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
+     "dateMs": 1797014381000
+    },
+    {
+     "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+     "dateMs": 1797013954000
+    },
+    {
+     "titre": "Avec « Que sait-on des migrations ? », un collectif de chercheurs entend rappeler les faits dans le débat sur l’immigration",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/11/avec-que-sait-on-des-migrations-un-collectif-de-chercheurs-entend-rappeler-les-faits-dans-le-debat-sur-l-immigration_6820757_3232.html",
+     "dateMs": 1797012014000
     }
    ]
   }
