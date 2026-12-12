@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-11T21:14:29+00:00",
- "genereMs": 1797023666875,
+ "genere": "2026-12-12T19:57:58+00:00",
+ "genereMs": 1797105476198,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Emmanuel Macron en Martinique : Suivez notre édition spéciale sur une exploitation agricole à la Trinité",
+     "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
      "source": "franceinfo",
-     "lien": "https://la1ere.franceinfo.fr/martinique/direct-video-emmanuel-macron-arrive-en-martinique-pour-lancer-sa-tournee-aux-antilles-suivez-ses-deplacements-et-ses-annonces-1766321.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797023276000
+     "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797105165000
     },
     {
-     "titre": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence",
+     "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/dans-les-hautes-pyrenees-quatre-plaintes-deposees-contre-une-enseignante-de-maternelle-soupconnee-de-viols-et-de-violence_8325888.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797020891000
+     "lien": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797104978000
     },
     {
-     "titre": "Réécoutez notre reportage avec le dernier infirmier libéral d'une zone prioritaire en Dordogne, lauréat 2026 du prix Varenne dans la catégorie radio",
+     "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-deserts-medicaux-on-est-tout-seul-et-on-se-debrouille-tout-seul-deplore-le-dernier-infirmier-liberal-d-une-zone-prioritaire-en-dordogne_7657267.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797020776000
+     "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797104237000
     },
     {
-     "titre": "Toulouse : La mise en service de la troisième ligne de métro reportée à 2030",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/toulouse/4269525-20261211-toulouse-mise-service-troisieme-ligne-metro-reportee-2030?at_medium=display&at_campaign=149",
-     "dateMs": 1797019107000
-    },
-    {
-     "titre": "\"On ne fait que ça, il faut finir avant la fin de l'année\" : une loi contraint les communes à supprimer les places de stationnement situées avant un passage piéton",
+     "titre": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/securite-routiere/on-ne-fait-que-ca-il-faut-finir-avant-la-fin-de-l-annee-une-loi-contraint-les-communes-a-supprimer-les-places-de-stationnement-situees-avant-un-passage-pieton_8325858.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797018663000
+     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797103684000
     },
     {
-     "titre": "Football : L’ancien capitaine des Bleus Hugo Lloris raccroche les crampons",
+     "titre": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
+     "dateMs": 1797103572000
+    },
+    {
+     "titre": "Tarifs des autoroutes : Les prix au péage vont-ils exploser en 2027 avec les demandes de Vinci ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/4269523-20261211-football-ancien-capitaine-bleus-hugo-lloris-raccroche-crampons?at_medium=display&at_campaign=149",
-     "dateMs": 1797018632000
+     "lien": "https://www.20minutes.fr/societe/4269607-20261212-tarifs-autoroutes-prix-peage-vont-exploser-2027-demandes-vinci?at_medium=display&at_campaign=149",
+     "dateMs": 1797101371000
     },
     {
-     "titre": "Le vapotage bientôt taxé dans toute l’Europe",
+     "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
-     "dateMs": 1797017065000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+     "dateMs": 1797100414000
     },
     {
-     "titre": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+     "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
-     "dateMs": 1797016213000
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
+     "dateMs": 1797099924000
     },
     {
-     "titre": "Les États-Unis ont envoyé un « avion renifleur » en Europe après l’explosion sur un site nucléaire russe",
+     "titre": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
+     "dateMs": 1797099090000
+    },
+    {
+     "titre": "Guerre en Ukraine : L’Ukraine sans doute au menu du G20, la possible trêve de Noël saluée",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/etats-unis/4269518-20261211-etats-unis-envoye-avion-renifleur-europe-apres-explosion-site-nucleaire-russe?at_medium=display&at_campaign=149",
-     "dateMs": 1797014783000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee?at_medium=display&at_campaign=149",
+     "dateMs": 1797098618000
     },
     {
-     "titre": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
-     "dateMs": 1797014612000
-    },
-    {
-     "titre": "Guerre en Ukraine : La Russie déchaîne le feu, Poutine fait cadeau de deux trêves de Noël à Trump",
+     "titre": "Attaque près d’une mosquée à Milwaukee : Croix gammée, ancien lutteur… Qui était l’assaillant ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4269436-20261211-guerre-ukraine-russie-dechaine-feu-poutine-fait-cadeau-deux-treves-noel-trump?at_medium=display&at_campaign=149",
-     "dateMs": 1797014382000
+     "lien": "https://www.20minutes.fr/monde/etats-unis/4269593-20261212-attaque-pres-mosquee-milwaukee-croix-gammee-ancien-lutteur-assaillant?at_medium=display&at_campaign=149",
+     "dateMs": 1797094843000
     },
     {
-     "titre": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
-     "dateMs": 1797014365000
+     "titre": "EN DIRECT Miss France 2027 : Une Miss maman pour une grande première ? Qui va succéder à Hinaupoko Devèze ?….",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/television/miss_france/4269595-20261212-direct-miss-france-2027-miss-maman-grande-premiere-va-succeder-hinaupoko-deveze?at_medium=display&at_campaign=149",
+     "dateMs": 1797094842000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+     "titre": "Angola: premier test de popularité pour Manuel Homem, candidat du parti au pouvoir à la présidence",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261212-angola-premier-test-de-popularit%C3%A9-pour-manuel-homem-candidat-du-parti-au-pouvoir-%C3%A0-la-pr%C3%A9sidence",
+     "dateMs": 1797104321000
+    },
+    {
+     "titre": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797023379000
+     "lien": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797104203000
     },
     {
-     "titre": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24",
-     "dateMs": 1797022094000
-    },
-    {
-     "titre": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
-     "dateMs": 1797021456000
-    },
-    {
-     "titre": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
-     "dateMs": 1797020833000
-    },
-    {
-     "titre": "Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents",
-     "dateMs": 1797019318000
-    },
-    {
-     "titre": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
-     "dateMs": 1797017088000
-    },
-    {
-     "titre": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+     "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
-     "dateMs": 1797016525000
+     "lien": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+     "dateMs": 1797103099000
     },
     {
-     "titre": "Eritreans flee to the mountains as military call-up intensifies",
+     "titre": "Belgium's prime minister resigns after failed budget negotiations",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797015378000
+     "lien": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797102184000
     },
     {
-     "titre": "Prostitution des mineurs en France: un phénomène en pleine explosion",
+     "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261211-prostitution-des-mineurs-en-france-un-ph%C3%A9nom%C3%A8ne-en-pleine-explosion",
-     "dateMs": 1797015282000
+     "lien": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+     "dateMs": 1797101828000
     },
     {
-     "titre": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
+     "titre": "Senate passes funding bill to avert US government shutdown",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797100531000
+    },
+    {
+     "titre": "Ligue 1: le PSG remporte le derby parisien face au PFC",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
-     "dateMs": 1797014381000
+     "lien": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc",
+     "dateMs": 1797099898000
     },
     {
-     "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
-     "dateMs": 1797013954000
+     "titre": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797099340000
     },
     {
-     "titre": "Avec « Que sait-on des migrations ? », un collectif de chercheurs entend rappeler les faits dans le débat sur l’immigration",
+     "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/11/avec-que-sait-on-des-migrations-un-collectif-de-chercheurs-entend-rappeler-les-faits-dans-le-debat-sur-l-immigration_6820757_3232.html",
-     "dateMs": 1797012014000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+     "dateMs": 1797098540000
+    },
+    {
+     "titre": "Au Paraguay, Miguel Vázquez, le banquier détonnant de Ueno Bank, à l’origine d’un scandale politique",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html",
+     "dateMs": 1797097630000
+    },
+    {
+     "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+     "dateMs": 1797096781000
+    },
+    {
+     "titre": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
+     "dateMs": 1797096645000
     }
    ]
   }
