@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-12T19:57:58+00:00",
- "genereMs": 1797105476198,
+ "genere": "2026-12-13T19:23:10+00:00",
+ "genereMs": 1797189788166,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+     "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797105165000
+     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797189440000
     },
     {
-     "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+     "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force?at_medium=display&at_campaign=149",
+     "dateMs": 1797187465000
+    },
+    {
+     "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797104978000
+     "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797187196000
     },
     {
-     "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
+     "titre": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797104237000
+     "lien": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797187021000
     },
     {
-     "titre": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+     "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+     "dateMs": 1797186964000
+    },
+    {
+     "titre": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797103684000
+     "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797186479000
     },
     {
-     "titre": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
+     "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
-     "dateMs": 1797103572000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+     "dateMs": 1797186427000
     },
     {
-     "titre": "Tarifs des autoroutes : Les prix au péage vont-ils exploser en 2027 avec les demandes de Vinci ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4269607-20261212-tarifs-autoroutes-prix-peage-vont-exploser-2027-demandes-vinci?at_medium=display&at_campaign=149",
-     "dateMs": 1797101371000
-    },
-    {
-     "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+     "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
-     "dateMs": 1797100414000
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+     "dateMs": 1797185216000
     },
     {
-     "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
+     "titre": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
-     "dateMs": 1797099924000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/le-palais-de-buckingham-s-etait-inquiete-en-2019-des-liens-financiers-de-l-ex-prince-andrew-selon-la-bbc_6821409_3210.html",
+     "dateMs": 1797184991000
     },
     {
-     "titre": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
-     "dateMs": 1797099090000
-    },
-    {
-     "titre": "Guerre en Ukraine : L’Ukraine sans doute au menu du G20, la possible trêve de Noël saluée",
+     "titre": "Guerre en Ukraine : Zelensky rappelle « qui est l’agresseur », le missile russe « Satan 2 » est opérationnel",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee?at_medium=display&at_campaign=149",
-     "dateMs": 1797098618000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4269706-20261213-guerre-ukraine-zelensky-rappelle-agresseur-missile-russe-satan-2-operationnel?at_medium=display&at_campaign=149",
+     "dateMs": 1797183125000
     },
     {
-     "titre": "Attaque près d’une mosquée à Milwaukee : Croix gammée, ancien lutteur… Qui était l’assaillant ?",
+     "titre": "Jean-Louis Calméjane, voix du rugby sur France Télévisions, est mort à 76 ans",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/etats-unis/4269593-20261212-attaque-pres-mosquee-milwaukee-croix-gammee-ancien-lutteur-assaillant?at_medium=display&at_campaign=149",
-     "dateMs": 1797094843000
+     "lien": "https://www.20minutes.fr/sport/rugby/6_nations/4269705-20261213-jean-louis-calmejane-voix-rugby-france-televisions-mort-76-ans?at_medium=display&at_campaign=149",
+     "dateMs": 1797181490000
     },
     {
-     "titre": "EN DIRECT Miss France 2027 : Une Miss maman pour une grande première ? Qui va succéder à Hinaupoko Devèze ?….",
+     "titre": "Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew avec la Corée du Nord",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/television/miss_france/4269595-20261212-direct-miss-france-2027-miss-maman-grande-premiere-va-succeder-hinaupoko-deveze?at_medium=display&at_campaign=149",
-     "dateMs": 1797094842000
+     "lien": "https://www.20minutes.fr/monde/royaume-uni/4269703-20261213-buckingham-inquiete-2019-liens-financiers-ex-prince-andrew-coree-nord?at_medium=display&at_campaign=149",
+     "dateMs": 1797181327000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Angola: premier test de popularité pour Manuel Homem, candidat du parti au pouvoir à la présidence",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261212-angola-premier-test-de-popularit%C3%A9-pour-manuel-homem-candidat-du-parti-au-pouvoir-%C3%A0-la-pr%C3%A9sidence",
-     "dateMs": 1797104321000
-    },
-    {
-     "titre": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "titre": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797104203000
+     "lien": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797189738000
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
-     "dateMs": 1797103099000
-    },
-    {
-     "titre": "Belgium's prime minister resigns after failed budget negotiations",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797102184000
-    },
-    {
-     "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
-     "dateMs": 1797101828000
-    },
-    {
-     "titre": "Senate passes funding bill to avert US government shutdown",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797100531000
-    },
-    {
-     "titre": "Ligue 1: le PSG remporte le derby parisien face au PFC",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc",
-     "dateMs": 1797099898000
-    },
-    {
-     "titre": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797099340000
-    },
-    {
-     "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
-     "dateMs": 1797098540000
-    },
-    {
-     "titre": "Au Paraguay, Miguel Vázquez, le banquier détonnant de Ueno Bank, à l’origine d’un scandale politique",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html",
-     "dateMs": 1797097630000
-    },
-    {
-     "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+     "titre": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-     "dateMs": 1797096781000
+     "lien": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+     "dateMs": 1797187616000
     },
     {
-     "titre": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+     "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
-     "dateMs": 1797096645000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+     "dateMs": 1797186474000
+    },
+    {
+     "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
+     "dateMs": 1797184553000
+    },
+    {
+     "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+     "dateMs": 1797184506000
+    },
+    {
+     "titre": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/sports/20261213-ligue-1-l-attribution-des-droits-tv-%C3%A0-bein-sports-pas-la-meilleure-solution-mais-la-moins-mauvaise",
+     "dateMs": 1797183170000
+    },
+    {
+     "titre": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
+     "dateMs": 1797182754000
+    },
+    {
+     "titre": "TV actor Lee Majors dies aged 87",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797180192000
+    },
+    {
+     "titre": "Mondial U17: le Sénégal termine sur le podium en battant la France",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
+     "dateMs": 1797179989000
+    },
+    {
+     "titre": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
+     "dateMs": 1797177415000
+    },
+    {
+     "titre": "France : focus sur la fertilité, un enjeu de santé publique",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
+     "dateMs": 1797176805000
+    },
+    {
+     "titre": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797161620000
     }
    ]
   }
