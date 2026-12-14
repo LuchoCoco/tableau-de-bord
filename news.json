@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-13T19:23:10+00:00",
- "genereMs": 1797189788166,
+ "genere": "2026-12-14T21:24:52+00:00",
+ "genereMs": 1797283490542,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+     "titre": "Couches, protections intimes… Le Conseil d'Etat demande au gouvernement d'améliorer la prise en charge des textiles sanitaires à usage unique",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797189440000
+     "lien": "https://www.franceinfo.fr/economie/couches-protections-intimes-le-conseil-d-etat-demande-au-gouvernement-d-ameliorer-la-prise-en-charge-des-textiles-sanitaires-a-usage-unique_8329395.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797282814000
     },
     {
-     "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force?at_medium=display&at_campaign=149",
-     "dateMs": 1797187465000
-    },
-    {
-     "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+     "titre": "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797187196000
+     "lien": "https://www.franceinfo.fr/monde/russie/qui-est-xenia-fedorova-expulsee-du-territoire-francais-accusee-d-etre-la-voix-du-kremlin_8329356.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797281945000
     },
     {
-     "titre": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+     "titre": "Les Victoires de la Musique dévoilent leurs nommés… TeddyBear, Vianney, Adèle Castillon et Camille Yembe en tête",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/4270081-20261214-victoires-musique-devoilent-nommes-teddybear-vianney-adele-castillon-camille-yembe-tete?at_medium=display&at_campaign=149",
+     "dateMs": 1797280835000
+    },
+    {
+     "titre": "Une vaste escroquerie aux cryptomonnaies démantelée, 2 600 victimes identifiées en Europe dont 600 en France",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797187021000
+     "lien": "https://www.franceinfo.fr/economie/bitcoin/une-vaste-escroquerie-aux-cryptomonnaies-demantelee-2-600-victimes-identifiees-en-europe-dont-600-en-france_8329344.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797280517000
     },
     {
-     "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
-     "dateMs": 1797186964000
-    },
-    {
-     "titre": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+     "titre": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797186479000
+     "lien": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797280101000
     },
     {
-     "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+     "titre": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
-     "dateMs": 1797186427000
+     "lien": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-vladimir-poutine-et-les-tensions-autour-de-la-guerre-en-ukraine-dominent-l-ouverture-du-sommet_6821562_3210.html",
+     "dateMs": 1797279038000
     },
     {
-     "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+     "titre": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
-     "dateMs": 1797185216000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html",
+     "dateMs": 1797277810000
     },
     {
-     "titre": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
+     "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/13/le-palais-de-buckingham-s-etait-inquiete-en-2019-des-liens-financiers-de-l-ex-prince-andrew-selon-la-bbc_6821409_3210.html",
-     "dateMs": 1797184991000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
+     "dateMs": 1797275101000
     },
     {
-     "titre": "Guerre en Ukraine : Zelensky rappelle « qui est l’agresseur », le missile russe « Satan 2 » est opérationnel",
+     "titre": "L’utilisation des tickets-restaurant au supermarché est bel et bien prolongée, tranche le Parlement",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4269706-20261213-guerre-ukraine-zelensky-rappelle-agresseur-missile-russe-satan-2-operationnel?at_medium=display&at_campaign=149",
-     "dateMs": 1797183125000
+     "lien": "https://www.20minutes.fr/economie/4270075-20261214-utilisation-tickets-restaurant-supermarche-bel-bien-prolongee-tranche-parlement?at_medium=display&at_campaign=149",
+     "dateMs": 1797274810000
     },
     {
-     "titre": "Jean-Louis Calméjane, voix du rugby sur France Télévisions, est mort à 76 ans",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/rugby/6_nations/4269705-20261213-jean-louis-calmejane-voix-rugby-france-televisions-mort-76-ans?at_medium=display&at_campaign=149",
-     "dateMs": 1797181490000
+     "titre": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
+     "dateMs": 1797274808000
     },
     {
-     "titre": "Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew avec la Corée du Nord",
+     "titre": "Guerre en Ukraine : Poutine justifie devant le G20 la poursuite du conflit, des trêves annoncées pour la fin d’année",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/royaume-uni/4269703-20261213-buckingham-inquiete-2019-liens-financiers-ex-prince-andrew-coree-nord?at_medium=display&at_campaign=149",
-     "dateMs": 1797181327000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4269979-20261214-guerre-ukraine-poutine-justifie-devant-g20-poursuite-conflit-treves-annoncees-fin-annee?at_medium=display&at_campaign=149",
+     "dateMs": 1797274649000
+    },
+    {
+     "titre": "Le cacique Raoni, emblématique défenseur de la forêt amazonienne, est décédé à l’âge de 94 ans",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/planete/4245616-20261214-cacique-raoni-emblematique-defenseur-foret-amazonienne-decede-age-94-ans?at_medium=display&at_campaign=149",
+     "dateMs": 1797272848000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797189738000
-    },
-    {
-     "titre": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+     "titre": "Le sujet du climat absent du G20 de Miami",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
-     "dateMs": 1797187616000
+     "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-le-sujet-du-climat-absent-du-g20-de-miami",
+     "dateMs": 1797282832000
     },
     {
-     "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+     "titre": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
-     "dateMs": 1797186474000
+     "lien": "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi",
+     "dateMs": 1797282785000
     },
     {
-     "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+     "titre": "Un serpent dans la bouche de la Vierge Marie ? L'IA et Moscou derrière ces théories complotistes",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
-     "dateMs": 1797184553000
+     "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261214-un-serpent-dans-la-bouche-de-la-vierge-marie-l-ia-et-moscou-derri%C3%A8re-ces-th%C3%A9ories-complotistes",
+     "dateMs": 1797282252000
     },
     {
-     "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+     "titre": "Raoni: la mort du gardien de l'Amazonie",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+     "dateMs": 1797281605000
+    },
+    {
+     "titre": "« Il avait le pouvoir de vie ou de mort, d’ouvrir ou de fermer la barrière » : Madjaliwa Safari condamné à dix-huit années de prison par la justice française pour son rôle dans le génocide des Tutsi au Rwanda",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
-     "dateMs": 1797184506000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
+     "dateMs": 1797280201000
     },
     {
-     "titre": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
+     "titre": "Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnassingbé",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/sports/20261213-ligue-1-l-attribution-des-droits-tv-%C3%A0-bein-sports-pas-la-meilleure-solution-mais-la-moins-mauvaise",
-     "dateMs": 1797183170000
+     "lien": "https://www.rfi.fr/fr/france/20261214-proc%C3%A8s-bollor%C3%A9-le-milliardaire-s-explique-sur-le-recrutement-du-demi-fr%C3%A8re-de-faure-gnassingb%C3%A9",
+     "dateMs": 1797279411000
     },
     {
-     "titre": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
-     "dateMs": 1797182754000
-    },
-    {
-     "titre": "TV actor Lee Majors dies aged 87",
+     "titre": "Some UK defence capabilities will soon be at lowest point, military chief warns",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797180192000
+     "lien": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797277062000
     },
     {
-     "titre": "Mondial U17: le Sénégal termine sur le podium en battant la France",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
-     "dateMs": 1797179989000
-    },
-    {
-     "titre": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
-     "dateMs": 1797177415000
-    },
-    {
-     "titre": "France : focus sur la fertilité, un enjeu de santé publique",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
-     "dateMs": 1797176805000
-    },
-    {
-     "titre": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "titre": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797161620000
+     "lien": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797276945000
+    },
+    {
+     "titre": "Thousands dress up as Santa for annual Mexico City race",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797276680000
+    },
+    {
+     "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+     "dateMs": 1797274037000
+    },
+    {
+     "titre": "Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l'Amazonie",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+     "dateMs": 1797272950000
+    },
+    {
+     "titre": "At least 13 killed in armed attack in Colombia, president says",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797272162000
     }
    ]
   }
