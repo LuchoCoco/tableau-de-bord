@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-16T15:33:19+00:00",
- "genereMs": 1797435197284,
+ "genere": "2026-12-17T11:10:45+00:00",
+ "genereMs": 1797505843227,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Cyclisme : Ouuuuf, Paul Seixas annonce qu’il sera bien au départ du Tour de France 2027",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/cyclisme/tour-de-france/4270484-20261216-cyclisme-ouuuuf-paul-seixas-annonce-bien-depart-tour-france-2027?at_medium=display&at_campaign=149",
-     "dateMs": 1797434523000
-    },
-    {
-     "titre": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
-     "dateMs": 1797433790000
-    },
-    {
-     "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+     "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron salue \"une voix contre l'oubli et le silence\"",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797433656000
+     "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797505591000
     },
     {
-     "titre": "Fin du suspense, Paul Seixas participera bien au Tour de France 2027",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/fin-du-suspense-paul-seixas-participera-bien-au-tour-de-france-2027_8331921.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797433466000
-    },
-    {
-     "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+     "titre": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah | « Il est des voix et des visages qui traversent le temps, guident dans les tempêtes, déchirent le silence » : le témoignage d’une enseignante aux In",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
-     "dateMs": 1797433099000
+     "lien": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html",
+     "dateMs": 1797505517000
     },
     {
-     "titre": "Olivier Nora sort du silence, huit mois après son éviction de la direction de Grasset",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/livres/article/2026/12/16/olivier-nora-sort-du-silence-huit-mois-apres-son-eviction-de-la-direction-de-grasset_6822209_3260.html",
-     "dateMs": 1797432058000
-    },
-    {
-     "titre": "Soupçonné d'avoir émis sur les fréquences radio réservées aux pilotes d'aéronefs, un jeune homme interpellé dans les Hautes-Pyrénées",
+     "titre": "Le parquet européen ordonne une perquisition au siège du parti d'extrême droite Vox, en pleines négociations pour entrer au gouvernement espagnol",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797431644000
+     "lien": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797505227000
     },
     {
-     "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+     "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
-     "dateMs": 1797431011000
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+     "dateMs": 1797505203000
     },
     {
-     "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+     "titre": "Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html",
+     "dateMs": 1797505203000
+    },
+    {
+     "titre": "Le Parlement entérine l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4270678-20261217-parlement-enterine-imprescriptibilite-crimes-sexuels-commis-mineurs?at_medium=display&at_campaign=149",
+     "dateMs": 1797504829000
+    },
+    {
+     "titre": "\"Indécent\", \"indigne\" : à l'hommage national à Ginette Kolinka, la classe politique outrée par la présence d'élus du Rassemblement national",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797430330000
+     "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797504763000
     },
     {
-     "titre": "Repas de Noël : Poissons flottant morts, hémorragies aux yeux… Foodwatch appelle à retirer le saumon de Norvège du menu",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/planete/4270463-20261216-repas-noel-poissons-flottant-morts-hemorragies-yeux-foodwatch-appelle-retirer-saumon-norvege-menu?at_medium=display&at_campaign=149",
-     "dateMs": 1797430037000
+     "titre": "\"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797504584000
     },
     {
-     "titre": "« Il faut changer cette culture du viol »… Des noms de voie d’escalade dans la Drôme font « honte » aux pratiquants",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/4270456-20261216-faut-changer-culture-viol-noms-voie-escalade-drome-font-honte-pratiquants?at_medium=display&at_campaign=149",
-     "dateMs": 1797429937000
+     "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+     "dateMs": 1797501383000
     },
     {
-     "titre": "Marine Le Pen : « Une incertitude »… L’étape judiciaire cruciale pour la candidate du RN devant la Cour de cassation",
+     "titre": "Guerre en Ukraine : « Une volonté de transparence »… Comment sont traités les prisonniers russes faits par Kiev ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/justice/4270446-20261216-marine-pen-incertitude-etape-judiciaire-cruciale-candidate-rn-devant-cour-cassation?at_medium=display&at_campaign=149",
-     "dateMs": 1797428359000
+     "lien": "https://www.20minutes.fr/monde/ukraine/4270518-20261217-guerre-ukraine-volonte-transparence-comment-traites-prisonniers-russes-faits-kiev?at_medium=display&at_campaign=149",
+     "dateMs": 1797499610000
+    },
+    {
+     "titre": "Var : Trois blessés dont deux graves par des tirs policiers après un refus d’obtempérer près de Toulon",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/faits_divers/4270608-20261217-var-trois-blesses-dont-deux-graves-tirs-policiers-apres-refus-obtemperer-pres-toulon?at_medium=display&at_campaign=149",
+     "dateMs": 1797495277000
+    },
+    {
+     "titre": "« Un sujet peu traité sur scène »… Dans son spectacle, Mehdi Djaadi aborde l’infertilité avec humour",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/culture/4270262-20261217-sujet-peu-traite-scene-spectacle-mehdi-djaadi-aborde-infertilite-humour?at_medium=display&at_campaign=149",
+     "dateMs": 1797493656000
     }
    ]
   },
@@ -85,79 +85,84 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "titre": "La Commission européenne inflige à TikTok une amende record de 1,91 milliard d’euros",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+     "dateMs": 1797505203000
+    },
+    {
+     "titre": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797434684000
+     "lien": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797505094000
     },
     {
-     "titre": "Présidentielle 2027 : la France menacée par la multiplication des ingérences russes",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
-     "dateMs": 1797434202000
+     "titre": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797504900000
     },
     {
-     "titre": "La Roumanie face à la guerre hybride russe : Bucarest en première ligne",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261216-la-roumanie-face-%C3%A0-la-guerre-hybride-russe-bucarest-en-premi%C3%A8re-ligne",
-     "dateMs": 1797433503000
-    },
-    {
-     "titre": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
-     "dateMs": 1797433202000
-    },
-    {
-     "titre": "En direct : le PSG affronte les Mamelodi Sundowns en finale de la Coupe intercontinentale",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-affronte-les-mamelodi-sundowns-pour-un-dernier-troph%C3%A9e-en-2026",
-     "dateMs": 1797432171000
-    },
-    {
-     "titre": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
-     "dateMs": 1797431800000
-    },
-    {
-     "titre": "RDC: le pessimisme des Congolais n'efface pas la popularité de Félix Tshisekedi, selon un sondage",
+     "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261216-rdc-le-pessimisme-des-congolais-n-efface-pas-la-popularit%C3%A9-de-f%C3%A9lix-tshisekedi-selon-un-sondage",
-     "dateMs": 1797431770000
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte",
+     "dateMs": 1797503788000
     },
     {
-     "titre": "Présidentielle française 2027 : une élection sous influence ?",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
-     "dateMs": 1797431722000
+     "titre": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder»",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/environnement/20261217-trafic-d-esp%C3%A8ces-sauvages-plus-de-60-000-sp%C3%A9cimens-et-produits-d%C3%A9riv%C3%A9s-saisis-lors-de-l-op%C3%A9ration-thunder",
+     "dateMs": 1797502341000
     },
     {
-     "titre": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797430978000
-    },
-    {
-     "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
-     "dateMs": 1797430922000
+     "lien": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
+     "dateMs": 1797502197000
     },
     {
-     "titre": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797430916000
+     "titre": "Comment la Chine étend son influence en formant les futurs chefs militaires africains",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261217-comment-la-chine-%C3%A9tend-son-influence-en-formant-les-futurs-chefs-militaires-africains",
+     "dateMs": 1797501871000
     },
     {
-     "titre": "« Savoir quand et où il meurt sur le champ de bataille » : comment une entreprise russe recrute et espionne des Africains pour combattre en Ukraine",
+     "titre": "Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude",
+     "dateMs": 1797500214000
+    },
+    {
+     "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/savoir-quand-et-ou-il-meurt-sur-le-champ-de-bataille-comment-une-entreprise-russe-recrute-et-espionne-des-africains-pour-combattre-en-ukraine_6822204_3212.html",
-     "dateMs": 1797430508000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+     "dateMs": 1797500191000
+    },
+    {
+     "titre": "Nigeria hit by nationwide blackout after power grid collapse",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797500019000
+    },
+    {
+     "titre": "Trump vetoes Epstein files bill minutes before deadline",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797499868000
+    },
+    {
+     "titre": "Donald Trump a conçu le sommet du G20 à Miami comme un produit de télé-réalité en faveur de son engagement prorusse",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html",
+     "dateMs": 1797498713000
     }
    ]
   }
  ],
- "erreurs": []
+ "erreurs": [
+  {
+   "source": "France 24",
+   "message": "HTTP Error 403: Forbidden"
+  }
+ ]
 }
