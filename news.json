@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-18T10:43:15+00:00",
- "genereMs": 1797590593701,
+ "genere": "2026-12-19T10:14:29+00:00",
+ "genereMs": 1797675268036,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Violences sexuelles dans le périscolaire à Paris : des parents se rassemblent pour dénoncer la « culture du déni » et l’inaction de la mairie",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/18/violences-sexuelles-dans-le-periscolaire-a-paris-des-parents-se-rassemblent-pour-denoncer-la-culture-du-deni-et-l-inaction-de-la-mairie_6822809_3224.html",
-     "dateMs": 1797590028000
-    },
-    {
-     "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+     "titre": "Budget 2027 : le mouvement sportif fait part de sa \"vive inquiétude face à la menace de disparition\" du Pass Sport en 2027",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797590005000
+     "lien": "https://www.franceinfo.fr/sports/budget-2027-le-mouvement-sportif-fait-part-de-sa-vive-inquietude-face-a-la-menace-de-disparition-du-pass-sport-en-2027_8336307.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797673918000
     },
     {
-     "titre": "Anthropic publie des pistes de découvertes en biologie et offre 100 millions de dollars pour les tester",
+     "titre": "Trois blessés légers dans un incendie en cours sur un site de Safran classé Seveso dans le Bas-Rhin, les personnes à proximité invitées à \"se confiner immédiatement\"",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/anthropic-publie-des-pistes-de-decouvertes-en-biologie-et-offre-100-millions-de-dollars-pour-les-tester_8334477.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797589756000
+     "lien": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797673594000
     },
     {
-     "titre": "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara",
+     "titre": "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-abdelmadjid-tebboune-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires-dans-le-sahara_8334852.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797589588000
+     "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797672854000
     },
     {
-     "titre": "Mort de William Sheller : au-delà d'\"Un homme heureux\", des mots qui ont marqué des générations",
+     "titre": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/musique/mort-de-william-sheller-au-dela-d-un-homme-heureux-des-mots-qui-ont-marque-des-generations_8334735.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797589562000
+     "lien": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797672667000
     },
     {
-     "titre": "Pourquoi les épisodes spéciaux de Noël sont-ils sacrés à la télévision britannique ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/serie/4270695-20261218-pourquoi-episodes-speciaux-noel-sacres-television-britannique?at_medium=display&at_campaign=149",
-     "dateMs": 1797589295000
-    },
-    {
-     "titre": "Meurtre de Thomas à Crépol : La circonstance aggravante de racisme contre « la race blanche » retenue par la justice",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4270900-20261218-meurtre-thomas-crepol-circonstance-aggravante-racisme-contre-race-blanche-retenue-justice?at_medium=display&at_campaign=149",
-     "dateMs": 1797588100000
-    },
-    {
-     "titre": "Serbie : deux mois après sa victoire dans les urnes, le mouvement étudiant fissuré par des tensions internes",
+     "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/18/serbie-deux-mois-apres-sa-victoire-dans-les-urnes-le-mouvement-etudiant-fissure-par-des-tensions-internes_6822803_3210.html",
-     "dateMs": 1797588003000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+     "dateMs": 1797671424000
     },
     {
-     "titre": "Présidentielle 2027 : « L’oncle qui dit qu’on n’a jamais essayé le RN »… LFI sort son jeu des 7 familles pour Noël",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4270870-20261218-presidentielle-2027-oncle-dit-jamais-essaye-rn-lfi-sort-jeu-7-familles-noel?at_medium=display&at_campaign=149",
-     "dateMs": 1797586602000
-    },
-    {
-     "titre": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
+     "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
-     "dateMs": 1797586404000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+     "dateMs": 1797669624000
     },
     {
-     "titre": "Alsace : Une enquête pour « enlèvement et séquestration » après la disparition de Luka à la sortie d’une discothèque",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/faits-divers-strasbourg/4270867-20261218-alsace-enquete-enlevement-sequestration-apres-disparition-luka-sortie-discotheque?at_medium=display&at_campaign=149",
-     "dateMs": 1797586388000
-    },
-    {
-     "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
+     "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
-     "dateMs": 1797586209000
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+     "dateMs": 1797668679000
+    },
+    {
+     "titre": "Dînette, maisonnettes, jeux d’éveil… On a visité l’usine du leader français du jouet",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/4269191-20261219-dinette-maisonnettes-jeux-eveil-visite-usine-leader-francais-jouet?at_medium=display&at_campaign=149",
+     "dateMs": 1797668658000
+    },
+    {
+     "titre": "« Cela peut désenchanter les tours de magie »… Comment les magiciens s’adaptent à l’heure des images générées par IA",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/television/4270469-20261219-peut-desenchanter-tours-magie-comment-magiciens-adaptent-heure-images-generees-ia?at_medium=display&at_campaign=149",
+     "dateMs": 1797668257000
+    },
+    {
+     "titre": "EN DIRECT Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets...",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
+     "dateMs": 1797667668000
+    },
+    {
+     "titre": "Truffe blanche contre truffe noire… Quand l’Italie et la France se disputent le diamant de la gastronomie",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/tempo/food/4268483-20261219-truffe-blanche-contre-truffe-noire-quand-italie-france-disputent-diamant-gastronomie?at_medium=display&at_campaign=149",
+     "dateMs": 1797667356000
+    },
+    {
+     "titre": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+     "dateMs": 1797665686000
     }
    ]
   },
@@ -85,78 +85,79 @@
    "nom": "International",
    "items": [
     {
-     "titre": "G20 de Miami: la désinformation au sommet",
+     "titre": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261218-g20-de-miami-la-d%C3%A9sinformation-au-sommet",
-     "dateMs": 1797590061000
+     "lien": "https://www.rfi.fr/fr/france/20261219-ri",
+     "dateMs": 1797673564000
     },
     {
-     "titre": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
+     "titre": "Centrafrique: après la «Journée sans information», les journalistes toujours menacés",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261219-centrafrique-apr%C3%A8s-la-journ%C3%A9e-sans-information-les-journalistes-toujours-menac%C3%A9s",
+     "dateMs": 1797672915000
+    },
+    {
+     "titre": "Ukraine: des adolescentes manipulées par la Russie pour tuer des soldats ukraniens",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261219-adolescentes-manipul%C3%A9es-par-la-russie-pour-tuer-des-soldats-ukraniensdol",
+     "dateMs": 1797672103000
+    },
+    {
+     "titre": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
-     "dateMs": 1797589807000
+     "lien": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
+     "dateMs": 1797670809000
     },
     {
-     "titre": "Argentine: en récession, Javier Milei maintient le cap de l'austérité",
+     "titre": "En Amérique latine, El Niño fait des ravages dans certains pays du continent",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-argentine-en-r%C3%A9cession-javier-milei-maintient-le-cap-de-l-aust%C3%A9rit%C3%A9",
-     "dateMs": 1797589447000
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-en-am%C3%A9rique-latine-el-ni%C3%B1o-fait-des-ravages-dans-certains-pays-du-continent",
+     "dateMs": 1797670396000
     },
     {
-     "titre": "Trump reçoit le Sud-Coréen Lee Jae-myung pour une visite axée sur la défense et les droits de douane",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-trump-re%C3%A7oit-le-sud-cor%C3%A9en-lee-jae-myung-pour-une-visite-ax%C3%A9e-sur-la-d%C3%A9fense-et-les-droits-de-douane",
-     "dateMs": 1797587850000
+     "titre": "En Ukraine, les raves pour survivre à la guerre",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
+     "dateMs": 1797668810000
     },
     {
-     "titre": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "titre": "Chinese premiere of Dune: Part Three cancelled",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797587256000
+     "lien": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797667465000
     },
     {
-     "titre": "En Martinique, l'armée française forme des soldats haïtiens",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261218-en-martinique-l-arm%C3%A9e-fran%C3%A7aise-forme-des-soldats-ha%C3%AFtiens",
-     "dateMs": 1797587159000
+     "titre": "US says thousands of Somali refugees could be deported",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797665243000
     },
     {
-     "titre": "Succession d’Antonio Guterres à l’ONU : une alarmante impasse",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/18/succession-d-antonio-guterres-a-l-onu-une-alarmante-impasse_6822801_3232.html",
-     "dateMs": 1797587109000
+     "titre": "Manifestations en direct : dispositif de sécurité renforcé face à la crainte d'un nouveau 17 octobre",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+     "dateMs": 1797663473000
     },
     {
-     "titre": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "titre": "L'Équateur frappé par des pluies et des crues meurtrières liées à El Niño",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+     "dateMs": 1797660950000
+    },
+    {
+     "titre": "Ukraine strikes Russian bridge to Crimea, Russia says",
      "source": "BBC World",
      "lien": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797586256000
+     "dateMs": 1797657213000
     },
     {
-     "titre": "En Suisse, des accommodements raisonnables avec la neutralité",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/18/en-suisse-des-accommodements-raisonnables-avec-la-neutralite_6822792_3232.html",
-     "dateMs": 1797584424000
-    },
-    {
-     "titre": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+     "titre": "Fiji extends state of disaster as El Niño fuels severe drought",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797582147000
-    },
-    {
-     "titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797581532000
+     "lien": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797655667000
     }
    ]
   }
  ],
- "erreurs": [
-  {
-   "source": "France 24",
-   "message": "HTTP Error 403: Forbidden"
-  }
- ]
+ "erreurs": []
 }
