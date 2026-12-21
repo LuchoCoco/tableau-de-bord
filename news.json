@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-20T10:19:53+00:00",
- "genereMs": 1797761992386,
+ "genere": "2026-12-21T12:11:21+00:00",
+ "genereMs": 1797855078760,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
-     "dateMs": 1797760931000
-    },
-    {
-     "titre": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
-     "dateMs": 1797760809000
-    },
-    {
-     "titre": "\"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797760560000
-    },
-    {
-     "titre": "Le vice-président américain, J.D. Vance, interrompu et hué lors d'un discours en Arizona",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797759872000
-    },
-    {
-     "titre": "Le joueur du Stade français Tanginoa Halaifonua touché aux cervicales lors du choc face à Toulouse et \"parti directement en chirurgie\"",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sports/rugby/stade-francais/le-joueur-du-stade-francais-tanginoa-halaifonua-touche-aux-cervicales-lors-du-choc-face-a-toulouse-et-parti-directement-en-chirurgie_8337354.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797759867000
-    },
-    {
-     "titre": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
-     "dateMs": 1797759296000
-    },
-    {
-     "titre": "Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/20/lyceen-eborgne-a-tours-liberation-revele-les-images-de-l-intervention-des-policiers-devant-le-lycee-balzac-et-du-tir-de-lbd-en-cause_6823727_3224.html",
-     "dateMs": 1797757744000
-    },
-    {
-     "titre": "En images - Roubion, Gresse… Découvrez les 10 stations de ski les moins chères d’Europe",
+     "titre": "En images : Ginette Kolinka, Jesse Jackson, Edgar Morin, Raoni… Ces personnalités qui nous ont quittés en 2026",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/diaporama/diaporama-4270447-images-roubion-gresse-decouvrez-10-stations-ski-moins-cheres-europe?at_medium=display&at_campaign=149",
-     "dateMs": 1797757357000
+     "lien": "https://www.20minutes.fr/diaporama/diaporama-4271386-images-ginette-kolinka-jesse-jackson-edgar-morin-raoni-personnalites-quittes-2026?at_medium=display&at_campaign=149",
+     "dateMs": 1797854271000
     },
     {
-     "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+     "titre": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
+     "dateMs": 1797852603000
+    },
+    {
+     "titre": "La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseur",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797757252000
+     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797852372000
     },
     {
-     "titre": "De « Heated Rivalry » à « Off Campus », comment les séries romantiques ont façonné nos playlists en 2026",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/serie/4270776-20261220-heated-rivalry-off-campus-comment-series-romantiques-faconne-playlists-2026?at_medium=display&at_campaign=149",
-     "dateMs": 1797756457000
+     "titre": "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797851867000
     },
     {
-     "titre": "Faut-il s’inquiéter de la hausse du taux d’alcool du champagne ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4270375-20261220-faut-inquieter-hausse-taux-alcool-champagne?at_medium=display&at_campaign=149",
-     "dateMs": 1797755856000
+     "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797851823000
     },
     {
-     "titre": "En images. « Harry Potter » : Des films à la série, comment les personnages cultes de la saga changent de visage ?",
+     "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+     "dateMs": 1797851445000
+    },
+    {
+     "titre": "L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797851376000
+    },
+    {
+     "titre": "Mort de William Sheller : Les obsèques du musicien se tiendront dans l’intimité dans le Loiret",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/serie/diaporama-4269216-images-harry-potter-films-serie-comment-personnages-cultes-saga-changent-visage?at_medium=display&at_campaign=149",
-     "dateMs": 1797753756000
+     "lien": "https://www.20minutes.fr/arts-stars/culture/musique/4271389-20261221-mort-william-sheller-obseques-musicien-tiendront-intimite-loiret?at_medium=display&at_campaign=149",
+     "dateMs": 1797850987000
+    },
+    {
+     "titre": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+     "dateMs": 1797850984000
+    },
+    {
+     "titre": "Noël aux urgences : des médecins passent au crible quatre-vingts ans de mésaventures festives",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html",
+     "dateMs": 1797850976000
+    },
+    {
+     "titre": "« T'es parfaite »...Michel Sardou est reparti de la séance de dédicace de Sarah Knafo à Saint-Tropez avec un livre signé",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4271384-20261221-parfaite-michel-sardou-reparti-seance-dedicace-sarah-knafo-saint-tropez-livre-signe?at_medium=display&at_campaign=149",
+     "dateMs": 1797850131000
+    },
+    {
+     "titre": "Pourquoi des milliers de places de stationnement vont disparaître d’ici au 31 décembre",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4271361-20261221-pourquoi-milliers-places-stationnement-vont-disparaitre-31-decembre?at_medium=display&at_campaign=149",
+     "dateMs": 1797848501000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "De Yaoundé à Melilla, le témoignage d’un ancien réfugié camerounais sur les routes migratoires",
+     "titre": "Jean-Noël Barrot en Israël : Retour sur les enjeux de cette visite",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-de-yaound%C3%A9-%C3%A0-melilla-le-t%C3%A9moignage-d-un-ancien-r%C3%A9fugi%C3%A9-camerounais-sur-les-routes-migratoires",
-     "dateMs": 1797761635000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-jean-no%C3%ABl-barrot-en-isra%C3%ABl-retour-sur-les-enjeux-de-cette-visite",
+     "dateMs": 1797854216000
     },
     {
-     "titre": "EN DIRECT - Au Liban, le Hezbollah appelle ses partisans à manifester dans tout le pays",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
-     "dateMs": 1797761557000
-    },
-    {
-     "titre": "À Beyrouth, le Hezbollah organise une démonstration de force",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
-     "dateMs": 1797761365000
-    },
-    {
-     "titre": "Iran bans sale of GTA 6 over violence and nudity",
+     "titre": "European investigators to help Serbia establish cause of deadly explosion",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797759428000
+     "lien": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797854117000
     },
     {
-     "titre": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "titre": "Cuba riposte aux menaces de Donald Trump en promettant \"l'enfer sur terre\" à tout agresseur",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-cuba-riposte-aux-menaces-de-donald-trump-en-promettant-l-enfer-sur-terre-%C3%A0-tout-agresseur",
+     "dateMs": 1797853672000
+    },
+    {
+     "titre": "Grèce: Eleni Vasilaki, une nonagénaire expulsée de chez elle, devenue symbole de la crise du logement",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261221-gr%C3%A8ce-eleni-vasilaki-une-nonag%C3%A9naire-expuls%C3%A9e-de-chez-elle-devenue-symbole-de-la-crise-du-logement",
+     "dateMs": 1797853600000
+    },
+    {
+     "titre": "Barrot entre \"symboliquement\" et brièvement dans Gaza : un grand pas diplomatique ?",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-entre-symboliquement-et-bri%C3%A8vement-dans-gaza-un-grand-pas-diplomatique",
+     "dateMs": 1797853336000
+    },
+    {
+     "titre": "Nigéria : le parcours du combattant des deux femmes candidates à la présidence",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-nig%C3%A9ria-le-parcours-du-combattant-des-deux-femmes-candidates-%C3%A0-la-pr%C3%A9sidence",
+     "dateMs": 1797853069000
+    },
+    {
+     "titre": "L’Arabie saoudite annonce un mort dans une frappe contre le port de Jazan",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/21/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_6824075_3210.html",
+     "dateMs": 1797852807000
+    },
+    {
+     "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797758669000
+     "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797852065000
     },
     {
-     "titre": "Arabie saoudite: les Houthis ciblent un site gazier du port de Jeddah, au bord de la mer Rouge",
+     "titre": "Australie: à Melbourne, un projet d'abrogation d'un traité en faveur des Aborigènes suscite l'émoi",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge",
-     "dateMs": 1797758108000
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261221-australie-%C3%A0-melbourne-un-projet-d-abrogation-d-un-trait%C3%A9-en-faveur-des-aborig%C3%A8nes-suscite-l-%C3%A9moi",
+     "dateMs": 1797852056000
     },
     {
-     "titre": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Irak inquiète les voyageurs",
+     "titre": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs",
-     "dateMs": 1797756247000
+     "lien": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
+     "dateMs": 1797850545000
     },
     {
-     "titre": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
-     "dateMs": 1797755453000
-    },
-    {
-     "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
-     "dateMs": 1797755226000
-    },
-    {
-     "titre": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
+     "titre": "Iran: une adolescente brave l'obligation du port du voile pour faire irruption sur un terrain de foot",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261220-%C3%A0-la-une-la-guerre-en-ukraine-responsable-d-un-d%C3%A9sastre-%C3%A9cologique",
-     "dateMs": 1797755154000
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
+     "dateMs": 1797849715000
     },
     {
-     "titre": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
-     "dateMs": 1797749361000
-    },
-    {
-     "titre": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
-     "dateMs": 1797746411000
+     "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797848576000
     }
    ]
   }
