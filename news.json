@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-21T12:11:21+00:00",
- "genereMs": 1797855078760,
+ "genere": "2026-12-22T11:57:23+00:00",
+ "genereMs": 1797940642313,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "En images : Ginette Kolinka, Jesse Jackson, Edgar Morin, Raoni… Ces personnalités qui nous ont quittés en 2026",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/diaporama/diaporama-4271386-images-ginette-kolinka-jesse-jackson-edgar-morin-raoni-personnalites-quittes-2026?at_medium=display&at_campaign=149",
-     "dateMs": 1797854271000
-    },
-    {
-     "titre": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
+     "titre": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
-     "dateMs": 1797852603000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
+     "dateMs": 1797939010000
     },
     {
-     "titre": "La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseur",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797852372000
-    },
-    {
-     "titre": "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797851867000
-    },
-    {
-     "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797851823000
-    },
-    {
-     "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
-     "dateMs": 1797851445000
-    },
-    {
-     "titre": "L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797851376000
-    },
-    {
-     "titre": "Mort de William Sheller : Les obsèques du musicien se tiendront dans l’intimité dans le Loiret",
+     "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/culture/musique/4271389-20261221-mort-william-sheller-obseques-musicien-tiendront-intimite-loiret?at_medium=display&at_campaign=149",
-     "dateMs": 1797850987000
+     "lien": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
+     "dateMs": 1797938677000
     },
     {
-     "titre": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+     "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
-     "dateMs": 1797850984000
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
+     "dateMs": 1797938662000
     },
     {
-     "titre": "Noël aux urgences : des médecins passent au crible quatre-vingts ans de mésaventures festives",
+     "titre": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html",
-     "dateMs": 1797850976000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
+     "dateMs": 1797938604000
     },
     {
-     "titre": "« T'es parfaite »...Michel Sardou est reparti de la séance de dédicace de Sarah Knafo à Saint-Tropez avec un livre signé",
+     "titre": "Mononucléose : Quels sont les signes de la maladie, dite « du baiser », qui peuvent alerter ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4271384-20261221-parfaite-michel-sardou-reparti-seance-dedicace-sarah-knafo-saint-tropez-livre-signe?at_medium=display&at_campaign=149",
-     "dateMs": 1797850131000
+     "lien": "https://www.20minutes.fr/sante/4271591-20261222-mononucleose-signes-maladie-dite-baiser-peuvent-alerter?at_medium=display&at_campaign=149",
+     "dateMs": 1797938275000
     },
     {
-     "titre": "Pourquoi des milliers de places de stationnement vont disparaître d’ici au 31 décembre",
+     "titre": "Le Congrès de Nouvelle-Calédonie vote des réformes pour sauver les comptes sociaux",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797937280000
+    },
+    {
+     "titre": "La Fédération française du prêt-à-porter féminin \"salue\" la prolongation des soldes d'hiver, et propose d'en \"mesurer les effets\"",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/economie/la-federation-francaise-du-pret-a-porter-feminin-salue-la-prolongation-des-soldes-d-hiver-et-propose-d-en-mesurer-les-effets_8339918.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797937012000
+    },
+    {
+     "titre": "\"Un peu de gaieté dans ce monde difficile\" : ce maire autorise le Père Noël à survoler cette commune d'Ardèche",
+     "source": "franceinfo",
+     "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/un-peu-de-gaiete-dans-ce-monde-difficile-ce-maire-autorise-le-pere-noel-a-survoler-cette-commune-d-ardeche-3470039.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797935609000
+    },
+    {
+     "titre": "Japon : Dix-huit mois de prison pour le serial killer de hamsters qui sévissait dans des « love hotels »",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4271361-20261221-pourquoi-milliers-places-stationnement-vont-disparaitre-31-decembre?at_medium=display&at_campaign=149",
-     "dateMs": 1797848501000
+     "lien": "https://www.20minutes.fr/monde/japon/4271594-20261222-japon-sevissait-love-hotels-dix-huit-mois-prison-serial-killer-hamsters?at_medium=display&at_campaign=149",
+     "dateMs": 1797935564000
+    },
+    {
+     "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1797935182000
+    },
+    {
+     "titre": "« Je suis plutôt chanceux au jeu »… On connaît le gagnant du gros pactole de 157 millions d’euros à l’EuroMillions",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4271597-20261222-plutot-chanceux-jeu-connait-gagnant-gros-pactole-157-millions-euros-euromillions?at_medium=display&at_campaign=149",
+     "dateMs": 1797934429000
+    },
+    {
+     "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
+     "dateMs": 1797934257000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Jean-Noël Barrot en Israël : Retour sur les enjeux de cette visite",
+     "titre": "En Namibie, la menace d'une nouvelle crise de l'eau",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-jean-no%C3%ABl-barrot-en-isra%C3%ABl-retour-sur-les-enjeux-de-cette-visite",
-     "dateMs": 1797854216000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-namibie-la-menace-d-une-nouvelle-crise-de-l-eau",
+     "dateMs": 1797940461000
     },
     {
-     "titre": "European investigators to help Serbia establish cause of deadly explosion",
+     "titre": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée de l'Est",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e-de-l-est",
+     "dateMs": 1797940240000
+    },
+    {
+     "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797854117000
+     "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797939750000
     },
     {
-     "titre": "Cuba riposte aux menaces de Donald Trump en promettant \"l'enfer sur terre\" à tout agresseur",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-cuba-riposte-aux-menaces-de-donald-trump-en-promettant-l-enfer-sur-terre-%C3%A0-tout-agresseur",
-     "dateMs": 1797853672000
+     "titre": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797939609000
     },
     {
-     "titre": "Grèce: Eleni Vasilaki, une nonagénaire expulsée de chez elle, devenue symbole de la crise du logement",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261221-gr%C3%A8ce-eleni-vasilaki-une-nonag%C3%A9naire-expuls%C3%A9e-de-chez-elle-devenue-symbole-de-la-crise-du-logement",
-     "dateMs": 1797853600000
-    },
-    {
-     "titre": "Barrot entre \"symboliquement\" et brièvement dans Gaza : un grand pas diplomatique ?",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-entre-symboliquement-et-bri%C3%A8vement-dans-gaza-un-grand-pas-diplomatique",
-     "dateMs": 1797853336000
-    },
-    {
-     "titre": "Nigéria : le parcours du combattant des deux femmes candidates à la présidence",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-nig%C3%A9ria-le-parcours-du-combattant-des-deux-femmes-candidates-%C3%A0-la-pr%C3%A9sidence",
-     "dateMs": 1797853069000
-    },
-    {
-     "titre": "L’Arabie saoudite annonce un mort dans une frappe contre le port de Jazan",
+     "titre": "Djihadisme : procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/21/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_6824075_3210.html",
-     "dateMs": 1797852807000
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html",
+     "dateMs": 1797939513000
     },
     {
-     "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
+     "titre": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique »",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+     "dateMs": 1797939510000
+    },
+    {
+     "titre": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+     "dateMs": 1797936552000
+    },
+    {
+     "titre": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
+     "dateMs": 1797936055000
+    },
+    {
+     "titre": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261222-proc%C3%A8s-bollor%C3%A9-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-%C3%A0-faure-gnassingb%C3%A9",
+     "dateMs": 1797934272000
+    },
+    {
+     "titre": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
+     "dateMs": 1797930822000
+    },
+    {
+     "titre": "Singapore jails man who punched passenger for reclining seat on flight",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797852065000
+     "lien": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1797930703000
     },
     {
-     "titre": "Australie: à Melbourne, un projet d'abrogation d'un traité en faveur des Aborigènes suscite l'émoi",
+     "titre": "Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261221-australie-%C3%A0-melbourne-un-projet-d-abrogation-d-un-trait%C3%A9-en-faveur-des-aborig%C3%A8nes-suscite-l-%C3%A9moi",
-     "dateMs": 1797852056000
-    },
-    {
-     "titre": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
-     "dateMs": 1797850545000
-    },
-    {
-     "titre": "Iran: une adolescente brave l'obligation du port du voile pour faire irruption sur un terrain de foot",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
-     "dateMs": 1797849715000
-    },
-    {
-     "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797848576000
+     "lien": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
+     "dateMs": 1797930023000
     }
    ]
   }
