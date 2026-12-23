@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-22T11:57:23+00:00",
- "genereMs": 1797940642313,
+ "genere": "2026-12-23T11:44:06+00:00",
+ "genereMs": 1798026244159,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
-     "dateMs": 1797939010000
-    },
-    {
-     "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
-     "dateMs": 1797938677000
-    },
-    {
-     "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-     "dateMs": 1797938662000
-    },
-    {
-     "titre": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
-     "dateMs": 1797938604000
-    },
-    {
-     "titre": "Mononucléose : Quels sont les signes de la maladie, dite « du baiser », qui peuvent alerter ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sante/4271591-20261222-mononucleose-signes-maladie-dite-baiser-peuvent-alerter?at_medium=display&at_campaign=149",
-     "dateMs": 1797938275000
-    },
-    {
-     "titre": "Le Congrès de Nouvelle-Calédonie vote des réformes pour sauver les comptes sociaux",
+     "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797937280000
+     "lien": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798025585000
     },
     {
-     "titre": "La Fédération française du prêt-à-porter féminin \"salue\" la prolongation des soldes d'hiver, et propose d'en \"mesurer les effets\"",
+     "titre": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/economie/la-federation-francaise-du-pret-a-porter-feminin-salue-la-prolongation-des-soldes-d-hiver-et-propose-d-en-mesurer-les-effets_8339918.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797937012000
+     "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798025520000
     },
     {
-     "titre": "\"Un peu de gaieté dans ce monde difficile\" : ce maire autorise le Père Noël à survoler cette commune d'Ardèche",
-     "source": "franceinfo",
-     "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/un-peu-de-gaiete-dans-ce-monde-difficile-ce-maire-autorise-le-pere-noel-a-survoler-cette-commune-d-ardeche-3470039.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797935609000
-    },
-    {
-     "titre": "Japon : Dix-huit mois de prison pour le serial killer de hamsters qui sévissait dans des « love hotels »",
+     "titre": "Pourquoi Saint-Étienne est toujours prise comme exemple pour parler de la pire ville de France ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/japon/4271594-20261222-japon-sevissait-love-hotels-dix-huit-mois-prison-serial-killer-hamsters?at_medium=display&at_campaign=149",
-     "dateMs": 1797935564000
+     "lien": "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france?at_medium=display&at_campaign=149",
+     "dateMs": 1798023055000
     },
     {
-     "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
+     "titre": "\"Ça nous permet de retrouver un rythme\" : des étudiants de l'ENS proposent des cours gratuits aux lycéens",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1797935182000
+     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ca-nous-permet-de-retrouver-un-rythme-des-etudiants-de-l-ens-proposent-des-cours-gratuits-aux-lyceens_8341223.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798022836000
     },
     {
-     "titre": "« Je suis plutôt chanceux au jeu »… On connaît le gagnant du gros pactole de 157 millions d’euros à l’EuroMillions",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4271597-20261222-plutot-chanceux-jeu-connait-gagnant-gros-pactole-157-millions-euros-euromillions?at_medium=display&at_campaign=149",
-     "dateMs": 1797934429000
+     "titre": "Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798022647000
     },
     {
-     "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
+     "titre": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
-     "dateMs": 1797934257000
+     "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+     "dateMs": 1798021497000
+    },
+    {
+     "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+     "dateMs": 1798021430000
+    },
+    {
+     "titre": "Ho ho ho, le bingo de Noël de la présidentielle 2027",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027?at_medium=display&at_campaign=149",
+     "dateMs": 1798020156000
+    },
+    {
+     "titre": "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html",
+     "dateMs": 1798020005000
+    },
+    {
+     "titre": "Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html",
+     "dateMs": 1798019958000
+    },
+    {
+     "titre": "Coupe de France : Pas de Vélodrome pour Endoume, qui défiera l’OL à Martigues, avec des « torches coincées dans le jean »",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/football/coupe-de-france/4271784-20261223-coupe-france-velodrome-endoume-defiera-ol-martigues-torches-coincees-jean?at_medium=display&at_campaign=149",
+     "dateMs": 1798016669000
+    },
+    {
+     "titre": "Mort de Clint Eastwood : Humaniste de droite, le cinéaste avait fini par se détourner de Trump",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump?at_medium=display&at_campaign=149",
+     "dateMs": 1798015533000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "En Namibie, la menace d'une nouvelle crise de l'eau",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-namibie-la-menace-d-une-nouvelle-crise-de-l-eau",
-     "dateMs": 1797940461000
+     "titre": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth",
+     "dateMs": 1798025203000
     },
     {
-     "titre": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée de l'Est",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e-de-l-est",
-     "dateMs": 1797940240000
-    },
-    {
-     "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797939750000
-    },
-    {
-     "titre": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797939609000
-    },
-    {
-     "titre": "Djihadisme : procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie",
+     "titre": "Au Soudan du Sud, 115 personnes tuées après un vol de bétail",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html",
-     "dateMs": 1797939513000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
+     "dateMs": 1798024979000
     },
     {
-     "titre": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
-     "dateMs": 1797939510000
-    },
-    {
-     "titre": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
-     "dateMs": 1797936552000
-    },
-    {
-     "titre": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
-     "dateMs": 1797936055000
-    },
-    {
-     "titre": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261222-proc%C3%A8s-bollor%C3%A9-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-%C3%A0-faure-gnassingb%C3%A9",
-     "dateMs": 1797934272000
-    },
-    {
-     "titre": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
-     "dateMs": 1797930822000
-    },
-    {
-     "titre": "Singapore jails man who punched passenger for reclining seat on flight",
+     "titre": "Kenya declares itself free of Ebola after 42 days with no new cases",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1797930703000
+     "lien": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798024141000
     },
     {
-     "titre": "Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs",
+     "titre": "Clap de fin pour la légende du cinéma Clint Eastwood",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
+     "dateMs": 1798023928000
+    },
+    {
+     "titre": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
+     "dateMs": 1798023799000
+    },
+    {
+     "titre": "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
+     "dateMs": 1798023610000
+    },
+    {
+     "titre": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798023543000
+    },
+    {
+     "titre": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798023294000
+    },
+    {
+     "titre": "Australie: une ONG aborigène réclame l'interdiction des coupures de courant pendant les canicules",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
-     "dateMs": 1797930023000
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261223-australie-une-ong-aborig%C3%A8ne-r%C3%A9clame-l-interdiction-des-coupures-de-courant-pendant-les-canicules",
+     "dateMs": 1798023047000
+    },
+    {
+     "titre": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
+     "dateMs": 1798022805000
+    },
+    {
+     "titre": "Israël doit rompre avec le jusqu’au-boutisme de Benyamin Nétanyahou à Gaza",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/23/israel-doit-rompre-avec-le-jusqu-au-boutisme-de-benyamin-netanyahou-a-gaza_6824865_3232.html",
+     "dateMs": 1798022608000
+    },
+    {
+     "titre": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens",
+     "dateMs": 1798022412000
     }
    ]
   }
