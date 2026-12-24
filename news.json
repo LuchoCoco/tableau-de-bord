@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-23T11:44:06+00:00",
- "genereMs": 1798026244159,
+ "genere": "2026-12-24T11:50:01+00:00",
+ "genereMs": 1798112997064,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798025585000
-    },
-    {
-     "titre": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798025520000
-    },
-    {
-     "titre": "Pourquoi Saint-Étienne est toujours prise comme exemple pour parler de la pire ville de France ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france?at_medium=display&at_campaign=149",
-     "dateMs": 1798023055000
-    },
-    {
-     "titre": "\"Ça nous permet de retrouver un rythme\" : des étudiants de l'ENS proposent des cours gratuits aux lycéens",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ca-nous-permet-de-retrouver-un-rythme-des-etudiants-de-l-ens-proposent-des-cours-gratuits-aux-lyceens_8341223.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798022836000
-    },
-    {
-     "titre": "Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798022647000
-    },
-    {
-     "titre": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+     "titre": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
-     "dateMs": 1798021497000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+     "dateMs": 1798111605000
     },
     {
-     "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+     "titre": "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
-     "dateMs": 1798021430000
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+     "dateMs": 1798111427000
     },
     {
-     "titre": "Ho ho ho, le bingo de Noël de la présidentielle 2027",
+     "titre": "« Nous sommes ouverts à cette idée »… Lily Collins tease déjà la suite de la série « Emily in Paris »",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027?at_medium=display&at_campaign=149",
-     "dateMs": 1798020156000
+     "lien": "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris?at_medium=display&at_campaign=149",
+     "dateMs": 1798110973000
     },
     {
-     "titre": "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »",
+     "titre": "Le Père Noël a livré son cadeau avec un peu d’avance chez Amandine Petit… Elle est enceinte !",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/people/4271979-20261224-pere-noel-livre-cadeau-peu-avance-chez-amandine-petit-enceinte?at_medium=display&at_campaign=149",
+     "dateMs": 1798110385000
+    },
+    {
+     "titre": "Présidentielle 2027 décalée : Paris-Roubaix piégé, Le rugby embêté… Les conséquences sur le calendrier sportif",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif?at_medium=display&at_campaign=149",
+     "dateMs": 1798109704000
+    },
+    {
+     "titre": "\"Ce n'est pas optimal pour la démocratie\", les militants sont divisés face à l'avancée de l'élection présidentielle",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/elections/ce-n-est-pas-optimal-pour-la-democratie-les-militants-sont-divises-face-a-l-avancee-de-l-election-presidentielle_8342651.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798109287000
+    },
+    {
+     "titre": "Toute l’info en 2 minutes : Une jumelle décédée, les tickets-resto validés et Sylvie, star d'« Emily in Paris »",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4271978-20261224-toute-info-2-minutes-jumelle-decedee-tickets-resto-valides-sylvie-star-emily-in-paris?at_medium=display&at_campaign=149",
+     "dateMs": 1798109202000
+    },
+    {
+     "titre": "Le suspect de la cyberattaque de la commission de la carte de presse sera jugé en février 2027",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-suspect-de-la-cyberattaque-de-la-commission-de-la-carte-de-presse-sera-juge-en-fevrier-2027_8342738.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798108900000
+    },
+    {
+     "titre": "Il n'y a plus aucun foyer de grippe aviaire en France, mais le risque reste \"élevé\", selon la ministre de l'Agriculture",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798108849000
+    },
+    {
+     "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798108546000
+    },
+    {
+     "titre": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html",
-     "dateMs": 1798020005000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+     "dateMs": 1798108108000
     },
     {
-     "titre": "Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée",
+     "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html",
-     "dateMs": 1798019958000
-    },
-    {
-     "titre": "Coupe de France : Pas de Vélodrome pour Endoume, qui défiera l’OL à Martigues, avec des « torches coincées dans le jean »",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/coupe-de-france/4271784-20261223-coupe-france-velodrome-endoume-defiera-ol-martigues-torches-coincees-jean?at_medium=display&at_campaign=149",
-     "dateMs": 1798016669000
-    },
-    {
-     "titre": "Mort de Clint Eastwood : Humaniste de droite, le cinéaste avait fini par se détourner de Trump",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump?at_medium=display&at_campaign=149",
-     "dateMs": 1798015533000
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+     "dateMs": 1798107899000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
+     "titre": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth",
-     "dateMs": 1798025203000
+     "lien": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9",
+     "dateMs": 1798112491000
     },
     {
-     "titre": "Au Soudan du Sud, 115 personnes tuées après un vol de bétail",
+     "titre": "Économie française: pourquoi l'année 2026 a été si difficile",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
+     "dateMs": 1798112283000
+    },
+    {
+     "titre": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
+     "dateMs": 1798111837000
+    },
+    {
+     "titre": "Australian mainland set for first white Christmas in 20 years",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798111745000
+    },
+    {
+     "titre": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798110933000
+    },
+    {
+     "titre": "Ukraine and European allies call for 48-hour truce to extend into January",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798109616000
+    },
+    {
+     "titre": "Montée de tensions au Bangladesh : “Soudain, il a sorti une machette”",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
+     "dateMs": 1798109193000
+    },
+    {
+     "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+     "dateMs": 1798108694000
+    },
+    {
+     "titre": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe",
+     "dateMs": 1798108586000
+    },
+    {
+     "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
+     "dateMs": 1798107208000
+    },
+    {
+     "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
+     "dateMs": 1798106670000
+    },
+    {
+     "titre": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
-     "dateMs": 1798024979000
-    },
-    {
-     "titre": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798024141000
-    },
-    {
-     "titre": "Clap de fin pour la légende du cinéma Clint Eastwood",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
-     "dateMs": 1798023928000
-    },
-    {
-     "titre": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
-     "dateMs": 1798023799000
-    },
-    {
-     "titre": "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
-     "dateMs": 1798023610000
-    },
-    {
-     "titre": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798023543000
-    },
-    {
-     "titre": "Trump confirms deal to sell historic property near White House to his library foundation",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798023294000
-    },
-    {
-     "titre": "Australie: une ONG aborigène réclame l'interdiction des coupures de courant pendant les canicules",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261223-australie-une-ong-aborig%C3%A8ne-r%C3%A9clame-l-interdiction-des-coupures-de-courant-pendant-les-canicules",
-     "dateMs": 1798023047000
-    },
-    {
-     "titre": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
-     "dateMs": 1798022805000
-    },
-    {
-     "titre": "Israël doit rompre avec le jusqu’au-boutisme de Benyamin Nétanyahou à Gaza",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/23/israel-doit-rompre-avec-le-jusqu-au-boutisme-de-benyamin-netanyahou-a-gaza_6824865_3232.html",
-     "dateMs": 1798022608000
-    },
-    {
-     "titre": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens",
-     "dateMs": 1798022412000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html",
+     "dateMs": 1798106623000
     }
    ]
   }
