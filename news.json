@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-24T11:50:01+00:00",
- "genereMs": 1798112997064,
+ "genere": "2026-12-25T11:43:27+00:00",
+ "genereMs": 1798199006617,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
-     "dateMs": 1798111605000
-    },
-    {
-     "titre": "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
-     "dateMs": 1798111427000
-    },
-    {
-     "titre": "« Nous sommes ouverts à cette idée »… Lily Collins tease déjà la suite de la série « Emily in Paris »",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris?at_medium=display&at_campaign=149",
-     "dateMs": 1798110973000
-    },
-    {
-     "titre": "Le Père Noël a livré son cadeau avec un peu d’avance chez Amandine Petit… Elle est enceinte !",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/people/4271979-20261224-pere-noel-livre-cadeau-peu-avance-chez-amandine-petit-enceinte?at_medium=display&at_campaign=149",
-     "dateMs": 1798110385000
-    },
-    {
-     "titre": "Présidentielle 2027 décalée : Paris-Roubaix piégé, Le rugby embêté… Les conséquences sur le calendrier sportif",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/cyclisme/4271966-20261224-presidentielle-2027-decalee-paris-roubaix-piege-rugby-embete-consequences-calendrier-sportif?at_medium=display&at_campaign=149",
-     "dateMs": 1798109704000
-    },
-    {
-     "titre": "\"Ce n'est pas optimal pour la démocratie\", les militants sont divisés face à l'avancée de l'élection présidentielle",
+     "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/elections/ce-n-est-pas-optimal-pour-la-democratie-les-militants-sont-divises-face-a-l-avancee-de-l-election-presidentielle_8342651.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798109287000
+     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798198546000
     },
     {
-     "titre": "Toute l’info en 2 minutes : Une jumelle décédée, les tickets-resto validés et Sylvie, star d'« Emily in Paris »",
+     "titre": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798197818000
+    },
+    {
+     "titre": "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+     "dateMs": 1798197655000
+    },
+    {
+     "titre": "\"Les gens ont peur de venir\" : à Bethléem, la messe de Noël reste fortement marquée par la guerre",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/proche-orient/reportage-les-gens-ont-peur-de-venir-a-bethleem-la-messe-de-noel-reste-fortement-marquee-par-la-guerre_8344115.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798197496000
+    },
+    {
+     "titre": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798197393000
+    },
+    {
+     "titre": "La reine Camilla, grippée, manque la messe de Noël",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4271978-20261224-toute-info-2-minutes-jumelle-decedee-tickets-resto-valides-sylvie-star-emily-in-paris?at_medium=display&at_campaign=149",
-     "dateMs": 1798109202000
+     "lien": "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel?at_medium=display&at_campaign=149",
+     "dateMs": 1798197324000
     },
     {
-     "titre": "Le suspect de la cyberattaque de la commission de la carte de presse sera jugé en février 2027",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-suspect-de-la-cyberattaque-de-la-commission-de-la-carte-de-presse-sera-juge-en-fevrier-2027_8342738.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798108900000
+     "titre": "Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
+     "dateMs": 1798196371000
     },
     {
-     "titre": "Il n'y a plus aucun foyer de grippe aviaire en France, mais le risque reste \"élevé\", selon la ministre de l'Agriculture",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798108849000
-    },
-    {
-     "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798108546000
-    },
-    {
-     "titre": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
+     "titre": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
-     "dateMs": 1798108108000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+     "dateMs": 1798194943000
     },
     {
-     "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+     "titre": "République démocratique du Congo : Au moins 115 morts après des pluies diluviennes à Kinshasa",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149",
+     "dateMs": 1798194545000
+    },
+    {
+     "titre": "« J’ai gagné, non ? »… Mis KO par Cédric Doumbé, Jake Paul ironise",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/boxe/4272086-20261225-gagne-non-mis-ko-cedric-doumbe-jake-paul-ironise?at_medium=display&at_campaign=149",
+     "dateMs": 1798193573000
+    },
+    {
+     "titre": "« C’est aussi émouvant que les mains de la grotte de Lascaux » : les vieilles photos de famille, une gageure à conserver et à transmettre",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-     "dateMs": 1798107899000
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html",
+     "dateMs": 1798192803000
+    },
+    {
+     "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+     "dateMs": 1798191317000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9",
-     "dateMs": 1798112491000
-    },
-    {
-     "titre": "Économie française: pourquoi l'année 2026 a été si difficile",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
-     "dateMs": 1798112283000
-    },
-    {
-     "titre": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
-     "dateMs": 1798111837000
-    },
-    {
-     "titre": "Australian mainland set for first white Christmas in 20 years",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798111745000
-    },
-    {
-     "titre": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798110933000
-    },
-    {
-     "titre": "Ukraine and European allies call for 48-hour truce to extend into January",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798109616000
-    },
-    {
-     "titre": "Montée de tensions au Bangladesh : “Soudain, il a sorti une machette”",
+     "titre": "\"Harry Potter\", ou comment traduire des mots imaginaires",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
-     "dateMs": 1798109193000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
+     "dateMs": 1798198951000
     },
     {
-     "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
+     "titre": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
-     "dateMs": 1798108694000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
+     "dateMs": 1798197993000
     },
     {
-     "titre": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
+     "titre": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+     "dateMs": 1798197834000
+    },
+    {
+     "titre": "L’intelligence artificielle va-t-elle remplacer les journalistes?",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe",
-     "dateMs": 1798108586000
+     "lien": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261225-l-intelligence-artificielle-va-t-elle-remplacer-les-journalistes",
+     "dateMs": 1798197750000
     },
     {
-     "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
+     "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
-     "dateMs": 1798107208000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+     "dateMs": 1798196949000
     },
     {
-     "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
-     "dateMs": 1798106670000
+     "titre": "Le documentaire «You can see everything» sur Elizabeth Holmes fait sensation",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-le-documentaire-you-can-see-everything-sur-elizabeth-holmes-fait-sensation",
+     "dateMs": 1798196733000
     },
     {
-     "titre": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+     "titre": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20261225-l-italie-craint-une-augmentation-de-la-pression-migratoire-depuis-la-libye",
+     "dateMs": 1798195420000
+    },
+    {
+     "titre": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post»",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post",
+     "dateMs": 1798195226000
+    },
+    {
+     "titre": "Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html",
-     "dateMs": 1798106623000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html",
+     "dateMs": 1798193710000
+    },
+    {
+     "titre": "Un tour du monde en images des célébrations de Noël",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html",
+     "dateMs": 1798193612000
+    },
+    {
+     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798192645000
+    },
+    {
+     "titre": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798161675000
     }
    ]
   }
