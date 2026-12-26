@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-25T11:43:27+00:00",
- "genereMs": 1798199006617,
+ "genere": "2026-12-26T11:12:28+00:00",
+ "genereMs": 1798283546976,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+     "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël, faisant au moins un mort",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798198546000
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798283100000
     },
     {
-     "titre": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+     "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798197818000
+     "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798282985000
     },
     {
-     "titre": "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
-     "dateMs": 1798197655000
-    },
-    {
-     "titre": "\"Les gens ont peur de venir\" : à Bethléem, la messe de Noël reste fortement marquée par la guerre",
+     "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/proche-orient/reportage-les-gens-ont-peur-de-venir-a-bethleem-la-messe-de-noel-reste-fortement-marquee-par-la-guerre_8344115.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798197496000
+     "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798281949000
     },
     {
-     "titre": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
+     "titre": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798197393000
+     "lien": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798280972000
     },
     {
-     "titre": "La reine Camilla, grippée, manque la messe de Noël",
+     "titre": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/4272093-20261225-reine-camilla-grippee-manque-messe-noel?at_medium=display&at_campaign=149",
-     "dateMs": 1798197324000
+     "lien": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes?at_medium=display&at_campaign=149",
+     "dateMs": 1798279056000
     },
     {
-     "titre": "Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains",
+     "titre": "Tchad : Une attaque de Boko Haram fait 56 morts et 145 blessés dans les rangs de l’armée",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains?at_medium=display&at_campaign=149",
-     "dateMs": 1798196371000
+     "lien": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee?at_medium=display&at_campaign=149",
+     "dateMs": 1798277672000
     },
     {
-     "titre": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+     "titre": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
-     "dateMs": 1798194943000
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
+     "dateMs": 1798277561000
     },
     {
-     "titre": "République démocratique du Congo : Au moins 115 morts après des pluies diluviennes à Kinshasa",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149",
-     "dateMs": 1798194545000
-    },
-    {
-     "titre": "« J’ai gagné, non ? »… Mis KO par Cédric Doumbé, Jake Paul ironise",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/boxe/4272086-20261225-gagne-non-mis-ko-cedric-doumbe-jake-paul-ironise?at_medium=display&at_campaign=149",
-     "dateMs": 1798193573000
-    },
-    {
-     "titre": "« C’est aussi émouvant que les mains de la grotte de Lascaux » : les vieilles photos de famille, une gageure à conserver et à transmettre",
+     "titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html",
-     "dateMs": 1798192803000
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+     "dateMs": 1798277404000
     },
     {
-     "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+     "titre": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
-     "dateMs": 1798191317000
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
+     "dateMs": 1798277404000
+    },
+    {
+     "titre": "Guerre en Ukraine : Dès la fin de la trêve de Noël, des missiles russes s’abattent sur Kiev",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/ukraine/4272136-20261226-guerre-ukraine-fin-treve-noel-missiles-russes-abattent-kiev?at_medium=display&at_campaign=149",
+     "dateMs": 1798276169000
+    },
+    {
+     "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+     "dateMs": 1798275614000
+    },
+    {
+     "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur?at_medium=display&at_campaign=149",
+     "dateMs": 1798272156000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "\"Harry Potter\", ou comment traduire des mots imaginaires",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
-     "dateMs": 1798198951000
-    },
-    {
-     "titre": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
-     "dateMs": 1798197993000
-    },
-    {
-     "titre": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
-     "dateMs": 1798197834000
-    },
-    {
-     "titre": "L’intelligence artificielle va-t-elle remplacer les journalistes?",
+     "titre": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261225-l-intelligence-artificielle-va-t-elle-remplacer-les-journalistes",
-     "dateMs": 1798197750000
+     "lien": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+     "dateMs": 1798283365000
     },
     {
-     "titre": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
+     "titre": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
-     "dateMs": 1798196949000
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+     "dateMs": 1798283241000
     },
     {
-     "titre": "Le documentaire «You can see everything» sur Elizabeth Holmes fait sensation",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-le-documentaire-you-can-see-everything-sur-elizabeth-holmes-fait-sensation",
-     "dateMs": 1798196733000
-    },
-    {
-     "titre": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261225-l-italie-craint-une-augmentation-de-la-pression-migratoire-depuis-la-libye",
-     "dateMs": 1798195420000
-    },
-    {
-     "titre": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post»",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post",
-     "dateMs": 1798195226000
-    },
-    {
-     "titre": "Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville",
+     "titre": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html",
-     "dateMs": 1798193710000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
+     "dateMs": 1798282809000
     },
     {
-     "titre": "Un tour du monde en images des célébrations de Noël",
+     "titre": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
+     "dateMs": 1798282753000
+    },
+    {
+     "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html",
-     "dateMs": 1798193612000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+     "dateMs": 1798282605000
     },
     {
-     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798192645000
+     "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+     "dateMs": 1798282415000
     },
     {
-     "titre": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "titre": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+     "dateMs": 1798281406000
+    },
+    {
+     "titre": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+     "dateMs": 1798281383000
+    },
+    {
+     "titre": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
+     "dateMs": 1798280232000
+    },
+    {
+     "titre": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261226-%C3%A0-la-une-en-ukraine-et-en-finlande-ne-pas-c%C3%A9der-%C3%A0-la-panique",
+     "dateMs": 1798278314000
+    },
+    {
+     "titre": "Russia resumes strikes across Ukraine after ceasefire ends",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798161675000
+     "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798277719000
+    },
+    {
+     "titre": "Missile russe en Finlande: «La Russie joue avec le feu», estime le général Dominique Trinquand",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
+     "dateMs": 1798276537000
     }
    ]
   }
