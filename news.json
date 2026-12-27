@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-26T11:12:28+00:00",
- "genereMs": 1798283546976,
+ "genere": "2026-12-27T11:21:43+00:00",
+ "genereMs": 1798370501939,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël, faisant au moins un mort",
+     "titre": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798283100000
+     "lien": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798370293000
     },
     {
-     "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+     "titre": "\"Ces animaux qui ont changé le monde\" : comment le poulet est parti à la conquête de la planète",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798282985000
+     "lien": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-[copy]-#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798369938000
     },
     {
-     "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+     "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798281949000
+     "lien": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798369627000
     },
     {
-     "titre": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+     "titre": "Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798280972000
+     "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798369435000
     },
     {
-     "titre": "Vous aimez « Orgueil et Préjugés » ? Sur Arte, « North and South » est la série romantique parfaite pour les fêtes",
+     "titre": "Goldman indétrônable, Léon Marchand et Le Pen en force : Le Top 50 2026 des personnalités préférées des Français",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/serie/4271827-20261226-aimez-orgueil-prejuges-arte-north-and-south-serie-romantique-parfaite-fetes?at_medium=display&at_campaign=149",
-     "dateMs": 1798279056000
+     "lien": "https://www.20minutes.fr/societe/4272196-20261227-goldman-indetronable-leon-marchand-pen-force-top-50-2026-personnalites-preferees-francais?at_medium=display&at_campaign=149",
+     "dateMs": 1798368130000
     },
     {
-     "titre": "Tchad : Une attaque de Boko Haram fait 56 morts et 145 blessés dans les rangs de l’armée",
+     "titre": "Dans la Somme, un mineur trouve la mort lors d’une partie de chasse ; une enquête a été ouverte",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
+     "dateMs": 1798367695000
+    },
+    {
+     "titre": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html",
+     "dateMs": 1798367009000
+    },
+    {
+     "titre": "Cameroun : Un concert de Tiakola vire au drame, au moins neufs morts dans une bousculade",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee?at_medium=display&at_campaign=149",
-     "dateMs": 1798277672000
+     "lien": "https://www.20minutes.fr/arts-stars/culture/musique/4272194-20261227-cameroun-concert-tiakola-vire-drame-moins-neufs-morts-bousculade?at_medium=display&at_campaign=149",
+     "dateMs": 1798365842000
     },
     {
-     "titre": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
-     "dateMs": 1798277561000
-    },
-    {
-     "titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
-     "dateMs": 1798277404000
-    },
-    {
-     "titre": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
-     "dateMs": 1798277404000
-    },
-    {
-     "titre": "Guerre en Ukraine : Dès la fin de la trêve de Noël, des missiles russes s’abattent sur Kiev",
+     "titre": "En images - Le « palmarès des palmarès » des 10 villes idéales des Français",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/ukraine/4272136-20261226-guerre-ukraine-fin-treve-noel-missiles-russes-abattent-kiev?at_medium=display&at_campaign=149",
-     "dateMs": 1798276169000
+     "lien": "https://www.20minutes.fr/diaporama/diaporama-4271854-images-palmares-palmares-10-villes-ideales-francais?at_medium=display&at_campaign=149",
+     "dateMs": 1798365757000
     },
     {
-     "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-     "dateMs": 1798275614000
-    },
-    {
-     "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
+     "titre": "Ces couples d’acteurs se sont mariés loin des caméras en 2026",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur?at_medium=display&at_campaign=149",
-     "dateMs": 1798272156000
+     "lien": "https://www.20minutes.fr/arts-stars/people/4269936-20261227-couples-acteurs-maries-loin-cameras-2026?at_medium=display&at_campaign=149",
+     "dateMs": 1798365757000
+    },
+    {
+     "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+     "dateMs": 1798365373000
+    },
+    {
+     "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+     "dateMs": 1798364569000
     }
    ]
   },
@@ -85,76 +85,76 @@
    "nom": "International",
    "items": [
     {
-     "titre": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-     "dateMs": 1798283365000
-    },
-    {
-     "titre": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+     "titre": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
-     "dateMs": 1798283241000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+     "dateMs": 1798369331000
     },
     {
-     "titre": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
+     "titre": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
-     "dateMs": 1798282809000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
+     "dateMs": 1798369227000
     },
     {
-     "titre": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
-     "dateMs": 1798282753000
-    },
-    {
-     "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+     "titre": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-     "dateMs": 1798282605000
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+     "dateMs": 1798369213000
     },
     {
-     "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-     "dateMs": 1798282415000
-    },
-    {
-     "titre": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-     "dateMs": 1798281406000
-    },
-    {
-     "titre": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+     "titre": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
-     "dateMs": 1798281383000
+     "lien": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
+     "dateMs": 1798369212000
     },
     {
-     "titre": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+     "titre": "Cuba : un navire de guerre américain repéré au large de l'île",
      "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
-     "dateMs": 1798280232000
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+     "dateMs": 1798368824000
     },
     {
-     "titre": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
+     "titre": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-%C3%A0-mossoul-fran%C3%A7ais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine",
+     "dateMs": 1798368363000
+    },
+    {
+     "titre": "Bolivie: la vague de chaleur liée au phénomène El Niño fait au moins 13 morts en trois jours",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261226-%C3%A0-la-une-en-ukraine-et-en-finlande-ne-pas-c%C3%A9der-%C3%A0-la-panique",
-     "dateMs": 1798278314000
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+     "dateMs": 1798368343000
     },
     {
-     "titre": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "titre": "Premier League : pour le retour du Boxing Day, City met la pression sur Arsenal",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
+     "dateMs": 1798368282000
+    },
+    {
+     "titre": "Des ONG accusent l’UE de contribuer à une exposition excessive aux polluants dans les aliments",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261227-des-ong-accusent-l-ue-de-contribuer-%C3%A0-une-exposition-excessive-aux-polluants-dans-les-aliments",
+     "dateMs": 1798367385000
+    },
+    {
+     "titre": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/tour-du-monde-des-correspondants/20261227-f%C3%AAtes-de-fin-d-ann%C3%A9e-les-programmes-t%C3%A9l%C3%A9vis%C3%A9s-incontournables-dans-le-monde",
+     "dateMs": 1798363749000
+    },
+    {
+     "titre": "À la Une: Palestine et Israël, la Terre Sainte et ses conflits",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261227-%C3%A0-la-une-palestine-et-isra%C3%ABl-la-terre-sainte-et-ses-conflits",
+     "dateMs": 1798363383000
+    },
+    {
+     "titre": "Beirut flights to resume after street protests stopped air travel",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798277719000
-    },
-    {
-     "titre": "Missile russe en Finlande: «La Russie joue avec le feu», estime le général Dominique Trinquand",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
-     "dateMs": 1798276537000
+     "lien": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798363083000
     }
    ]
   }
