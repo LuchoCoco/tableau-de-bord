@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-28T13:34:50+00:00",
- "genereMs": 1798464889060,
+ "genere": "2026-12-29T12:56:07+00:00",
+ "genereMs": 1798548965998,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "Frappes américaines sur La Havane : le président cubain dénonce une attaque \"lâche\" et avertit que ses forces armées sont \"prêtes à repousser toute agression\"",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798463871000
-    },
-    {
-     "titre": "Après l'incendie à l'origine des explosions à Beyrouth, l'armée libanaise enquête sur les causes",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/apres-l-incendie-a-l-origine-des-explosions-a-beyrouth-l-armee-libanaise-enquete-sur-les-causes_8347133.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798463380000
-    },
-    {
-     "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798463060000
-    },
-    {
-     "titre": "Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798462188000
-    },
-    {
-     "titre": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-     "dateMs": 1798461509000
-    },
-    {
-     "titre": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
-     "dateMs": 1798461002000
-    },
-    {
-     "titre": "Avant le drame de la Grande Motte, ces autres accidents de manèges",
+     "titre": "États-Unis : Centrale solaire, bunker souterrain… Mais à quoi se prépare donc le PDG d’OpenAI Sam Altman ?",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4272388-20261228-avant-drame-grande-motte-autres-accidents-maneges?at_medium=display&at_campaign=149",
-     "dateMs": 1798460829000
+     "lien": "https://www.20minutes.fr/monde/etats-unis/4272574-20261229-etats-unis-centrale-solaire-bunker-souterrain-quoi-prepare-donc-pdg-openai-sam-altman?at_medium=display&at_campaign=149",
+     "dateMs": 1798548084000
     },
     {
-     "titre": "Disparition de Joy en Meurthe-et-Moselle : Un corps a été retrouvé",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4272422-20261228-disparition-joy-meurthe-moselle-corps-retrouve-canal?at_medium=display&at_campaign=149",
-     "dateMs": 1798458203000
+     "titre": "A quoi peut servir la réunion du Conseil de sécurité de l’ONU après les frappes américaines sur Cuba ?",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/a-quoi-peut-servir-la-reunion-du-conseil-de-securite-de-l-onu-apres-les-frappes-americaines-sur-cuba_8348303.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798546562000
     },
     {
-     "titre": "EN DIRECT, Cuba : Emmanuel Macron dénonce une « violation du droit international » et appelle les Etats-Unis à la « retenue »",
+     "titre": "Un dispositif d'écoute et de soutien mis en place à la rentrée dans le lycée de Joy Valentin",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/un-dispositif-d-ecoute-et-de-soutien-mis-en-place-a-la-rentree-dans-le-lycee-de-joy-valentin_8348492.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798545959000
+    },
+    {
+     "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
-     "dateMs": 1798457717000
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
+     "dateMs": 1798545714000
     },
     {
-     "titre": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+     "titre": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
-     "dateMs": 1798457408000
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-nanni-moretti-et-de-marco-bellocchio_6826248_3246.html",
+     "dateMs": 1798545607000
     },
     {
-     "titre": "Drôme : Un homme tué par balles à Valence, trois suspects en garde à vue",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4272401-20261228-drome-homme-tue-balles-valence-trois-suspects-garde-vue?at_medium=display&at_campaign=149",
-     "dateMs": 1798454694000
+     "titre": "Frappes américaines à Cuba : au moins deux bâtiments détruits, selon l'analyse d'images satellite",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798545396000
     },
     {
-     "titre": "Disparition de Joy en Meurthe-et-Moselle : Les recherches de l’adolescente reprennent ce lundi dans le canal",
+     "titre": "\"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798544698000
+    },
+    {
+     "titre": "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
+     "dateMs": 1798543762000
+    },
+    {
+     "titre": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
+     "dateMs": 1798543296000
+    },
+    {
+     "titre": "Amendes : Un délai supplémentaire accordé pour payer ses contraventions en raison d’une possible cyberattaque",
      "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/faits_divers/4272389-20261228-disparition-joy-meurthe-moselle-recherches-ado-reprennent-lundi-canal?at_medium=display&at_campaign=149",
-     "dateMs": 1798451195000
+     "lien": "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque?at_medium=display&at_campaign=149",
+     "dateMs": 1798539909000
+    },
+    {
+     "titre": "Un TGV Paris-Marseille arrive avec plus de huit heures de retard",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard?at_medium=display&at_campaign=149",
+     "dateMs": 1798538444000
+    },
+    {
+     "titre": "PSG : Et si l’humoriste Kheiron avait joué un rôle clé dans le double sacre européen (via l’explosion de Dembélé) ?",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/football/ligue_des_champions/4272528-20261229-psg-si-humoriste-kheiron-joue-role-cle-double-sacre-europeen-via-explosion-dembele?at_medium=display&at_campaign=149",
+     "dateMs": 1798537626000
     }
    ]
   },
@@ -85,79 +85,78 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Taïwan: vives inquiétudes après que Donald Trump a désigné l'île comme faisant partie de la Chine",
+     "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine",
-     "dateMs": 1798464609000
+     "lien": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+     "dateMs": 1798548876000
     },
     {
-     "titre": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
+     "titre": "Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/video/2026/12/28/bombardements-des-etats-unis-a-cuba-les-images-verifiees_6826058_3210.html",
-     "dateMs": 1798464018000
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
+     "dateMs": 1798547028000
     },
     {
-     "titre": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
+     "titre": "EN DIRECT, Cuba : le dialogue entre la Russie et les Etats-Unis se poursuivra malgré l’attaque à La Havane, dit le porte-parole du Kremlin",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
+     "dateMs": 1798546287000
+    },
+    {
+     "titre": "« Entrés dans l’arène mondiale par Cuba, les Etats-Unis seraient-ils en train d’en ressortir par la même porte ? »",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/29/entres-dans-l-arene-mondiale-par-cuba-les-etats-unis-seraient-ils-en-train-d-en-ressortir-par-la-meme-porte_6826249_3232.html",
+     "dateMs": 1798545610000
+    },
+    {
+     "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
      "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient",
-     "dateMs": 1798463964000
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
+     "dateMs": 1798544055000
     },
     {
-     "titre": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
-     "dateMs": 1798463778000
+     "titre": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798543355000
     },
     {
-     "titre": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
-     "dateMs": 1798463764000
+     "titre": "Pope welcomes Chow Chow puppy Max to Vatican",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798543192000
+    },
+    {
+     "titre": "Présidentielle en France: en Martinique, Teddy Riner veut propulser sa campagne malgré un accueil mitigé",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
+     "dateMs": 1798542535000
+    },
+    {
+     "titre": "Le paracétamol au principe actif «made in France» en pharmacie dès juillet 2027",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/france/20261229-le-parac%C3%A9tamol-au-principe-actif-made-in-france-en-pharmacie-d%C3%A8s-juillet-2027",
+     "dateMs": 1798540438000
+    },
+    {
+     "titre": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798535584000
     },
     {
      "titre": "Why has the US struck Cuba and what do we know so far?",
      "source": "BBC World",
      "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798463417000
-    },
-    {
-     "titre": "Cuba et les États-Unis : de la révolution de 1959 à l'embargo, une histoire de tensions",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
-     "dateMs": 1798462282000
-    },
-    {
-     "titre": "Frappes américaines sur Cuba: les images mensongères inondent les réseaux sociaux",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-frappes-am%C3%A9ricaines-sur-cuba-les-images-mensong%C3%A8res-inondent-les-r%C3%A9seaux-sociaux",
-     "dateMs": 1798462104000
-    },
-    {
-     "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-2",
-     "dateMs": 1798461995000
-    },
-    {
-     "titre": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798459620000
-    },
-    {
-     "titre": "En vidéo. Etats-Unis/Cuba : comment en est-on arrivé là ? Comprendre en trois minutes",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/28/etats-unis-cuba-comment-en-est-on-arrive-la-comprendre-en-trois-minutes_6738772_6176283.html",
-     "dateMs": 1798459243000
-    },
-    {
-     "titre": "Pourquoi il faut respecter les peuples autochtones du bassin du Congo",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261228-pourquoi-il-faut-respecter-les-peuples-autochtones-du-bassin-du-congo",
-     "dateMs": 1798457820000
+     "dateMs": 1798521533000
     }
    ]
   }
  ],
- "erreurs": []
+ "erreurs": [
+  {
+   "source": "France 24",
+   "message": "HTTP Error 403: Forbidden"
+  }
+ ]
 }
