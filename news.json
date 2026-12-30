@@ -1,82 +1,82 @@
 {
- "genere": "2026-12-29T12:56:07+00:00",
- "genereMs": 1798548965998,
+ "genere": "2026-12-30T12:08:04+00:00",
+ "genereMs": 1798632482092,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "États-Unis : Centrale solaire, bunker souterrain… Mais à quoi se prépare donc le PDG d’OpenAI Sam Altman ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/monde/etats-unis/4272574-20261229-etats-unis-centrale-solaire-bunker-souterrain-quoi-prepare-donc-pdg-openai-sam-altman?at_medium=display&at_campaign=149",
-     "dateMs": 1798548084000
-    },
-    {
-     "titre": "A quoi peut servir la réunion du Conseil de sécurité de l’ONU après les frappes américaines sur Cuba ?",
+     "titre": "\"C'est une vraie avancée\" : la loi contre la déforestation importée dans l'UE est saluée par les ONG, même si elle reste \"incomplète\"",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/a-quoi-peut-servir-la-reunion-du-conseil-de-securite-de-l-onu-apres-les-frappes-americaines-sur-cuba_8348303.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798546562000
+     "lien": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798631495000
     },
     {
-     "titre": "Un dispositif d'écoute et de soutien mis en place à la rentrée dans le lycée de Joy Valentin",
+     "titre": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/un-dispositif-d-ecoute-et-de-soutien-mis-en-place-a-la-rentree-dans-le-lycee-de-joy-valentin_8348492.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798545959000
+     "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ils-ont-pris-du-retard-on-essaie-de-le-pallier-face-aux-blocages-dans-les-lycees-des-professeurs-proposent-des-cours-de-soutien-scolaire-sur-la-base-du-volontariat_8349521.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798631206000
     },
     {
-     "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
-     "dateMs": 1798545714000
-    },
-    {
-     "titre": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-nanni-moretti-et-de-marco-bellocchio_6826248_3246.html",
-     "dateMs": 1798545607000
-    },
-    {
-     "titre": "Frappes américaines à Cuba : au moins deux bâtiments détruits, selon l'analyse d'images satellite",
+     "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798545396000
+     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798631028000
     },
     {
-     "titre": "\"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
+     "titre": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
+     "dateMs": 1798630948000
+    },
+    {
+     "titre": "Une partie du Brésil accablée par une étouffante vague de chaleur",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
+     "dateMs": 1798630203000
+    },
+    {
+     "titre": "Cyril Hanouna, Karine Le Marchand, Faustine Bollaert… Qui sont les personnalités TV préférées des Français",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/television/4272717-20261230-cyril-hanouna-karine-marchand-faustine-bollaert-personnalites-tv-preferees-francais?at_medium=display&at_campaign=149",
+     "dateMs": 1798629289000
+    },
+    {
+     "titre": "Une rentrée littéraire d'hiver à l'offre éclectique, entre best-sellers et expérimentations avec l'IA",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798544698000
+     "lien": "https://www.franceinfo.fr/culture/livres/une-rentree-litteraire-d-hiver-a-l-offre-eclectique-entre-best-sellers-et-experimentations-avec-l-ia_8349659.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798629122000
     },
     {
-     "titre": "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
+     "titre": "Pour plaire aux Etats-Unis, la Turquie se sépare de ses systèmes russes de défense aérienne S-400",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/russie/4272692-20261230-plaire-etats-unis-turquie-separe-systemes-russes-defense-aerienne-400?at_medium=display&at_campaign=149",
+     "dateMs": 1798628852000
+    },
+    {
+     "titre": "Canal+ rend hommage à son assistant réalisateur, mort en tentant de sauver une femme de la noyade en Bretagne",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/sport/4272719-20261230-canal-rend-hommage-assistant-realisateur-mort-tentant-sauver-femme-noyade-bretagne?at_medium=display&at_campaign=149",
+     "dateMs": 1798628524000
+    },
+    {
+     "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
-     "dateMs": 1798543762000
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+     "dateMs": 1798628402000
     },
     {
-     "titre": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
+     "titre": "Toute l’info en 2 minutes : Trump évoque des discussions avec Cuba, Menconi abattu, 35 millions de piratages potentiels",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272713-20261230-toute-info-2-minutes-trump-evoque-discussions-cuba-menconi-abattu-35-millions-piratages-potentiels?at_medium=display&at_campaign=149",
+     "dateMs": 1798627788000
+    },
+    {
+     "titre": "Boire de l’eau entre deux verres d’alcool permet-il d’éviter la gueule de bois ?",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-     "dateMs": 1798543296000
-    },
-    {
-     "titre": "Amendes : Un délai supplémentaire accordé pour payer ses contraventions en raison d’une possible cyberattaque",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4272523-20261229-amendes-delai-supplementaire-accorde-payer-contraventions-raison-possible-cyberattaque?at_medium=display&at_campaign=149",
-     "dateMs": 1798539909000
-    },
-    {
-     "titre": "Un TGV Paris-Marseille arrive avec plus de huit heures de retard",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4272541-20261229-tgv-paris-marseille-arrive-pres-dix-heures-retard?at_medium=display&at_campaign=149",
-     "dateMs": 1798538444000
-    },
-    {
-     "titre": "PSG : Et si l’humoriste Kheiron avait joué un rôle clé dans le double sacre européen (via l’explosion de Dembélé) ?",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/sport/football/ligue_des_champions/4272528-20261229-psg-si-humoriste-kheiron-joue-role-cle-double-sacre-europeen-via-explosion-dembele?at_medium=display&at_campaign=149",
-     "dateMs": 1798537626000
+     "lien": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/30/boire-de-l-eau-entre-deux-verres-d-alcool-permet-il-d-eviter-la-gueule-de-bois_6826576_6579630.html",
+     "dateMs": 1798627240000
     }
    ]
   },
@@ -85,78 +85,79 @@
    "nom": "International",
    "items": [
     {
-     "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-     "dateMs": 1798548876000
-    },
-    {
-     "titre": "Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
-     "dateMs": 1798547028000
-    },
-    {
-     "titre": "EN DIRECT, Cuba : le dialogue entre la Russie et les Etats-Unis se poursuivra malgré l’attaque à La Havane, dit le porte-parole du Kremlin",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
-     "dateMs": 1798546287000
-    },
-    {
-     "titre": "« Entrés dans l’arène mondiale par Cuba, les Etats-Unis seraient-ils en train d’en ressortir par la même porte ? »",
-     "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/29/entres-dans-l-arene-mondiale-par-cuba-les-etats-unis-seraient-ils-en-train-d-en-ressortir-par-la-meme-porte_6826249_3232.html",
-     "dateMs": 1798545610000
-    },
-    {
-     "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
-     "dateMs": 1798544055000
-    },
-    {
-     "titre": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "titre": "Six dead during US East Coast storm as West Coast braces for own disruption",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798543355000
+     "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798632119000
     },
     {
-     "titre": "Pope welcomes Chow Chow puppy Max to Vatican",
+     "titre": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798543192000
+     "lien": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798631785000
     },
     {
-     "titre": "Présidentielle en France: en Martinique, Teddy Riner veut propulser sa campagne malgré un accueil mitigé",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
-     "dateMs": 1798542535000
+     "titre": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
+     "dateMs": 1798631704000
     },
     {
-     "titre": "Le paracétamol au principe actif «made in France» en pharmacie dès juillet 2027",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/france/20261229-le-parac%C3%A9tamol-au-principe-actif-made-in-france-en-pharmacie-d%C3%A8s-juillet-2027",
-     "dateMs": 1798540438000
-    },
-    {
-     "titre": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+     "titre": "Corsican crime figure shot dead in French Riviera",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798535584000
+     "lien": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798631423000
     },
     {
-     "titre": "Why has the US struck Cuba and what do we know so far?",
+     "titre": "What reasons are US leaders giving for Cuba strikes?",
      "source": "BBC World",
      "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798521533000
+     "dateMs": 1798631024000
+    },
+    {
+     "titre": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
+     "dateMs": 1798630655000
+    },
+    {
+     "titre": "L’Arménie choisit le groupe français Egis pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
+     "source": "Le Monde International",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html",
+     "dateMs": 1798629786000
+    },
+    {
+     "titre": "Pourquoi le changement climatique bouleverse l'humanité?",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261230-pourquoi-le-changement-climatique-bouleverse-l-humanit%C3%A9",
+     "dateMs": 1798629671000
+    },
+    {
+     "titre": "En 2026, la Chine a battu un record de lancements spatiaux avec 99 fusées",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261230-en-2026-la-chine-a-battu-un-record-de-lancements-spatiaux-avec-99-fus%C3%A9es",
+     "dateMs": 1798629204000
+    },
+    {
+     "titre": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
+     "source": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
+     "dateMs": 1798628885000
+    },
+    {
+     "titre": "«Vivre ici, c'est un cauchemar»: six mois après le séisme, les Vénézuéliens toujours sans logement stable",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-vivre-ici-c-est-un-cauchemar-six-mois-apr%C3%A8s-le-s%C3%A9isme-les-v%C3%A9n%C3%A9zu%C3%A9liens-toujours-sans-logement-stable",
+     "dateMs": 1798628593000
+    },
+    {
+     "titre": "Football: le gardien de Santos, Diogenes porté disparu après un accident de bateau",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/sports/20261230-football-le-gardien-de-santos-diogenes-port%C3%A9-disparu-apr%C3%A8s-un-accident-de-bateau",
+     "dateMs": 1798628404000
     }
    ]
   }
  ],
- "erreurs": [
-  {
-   "source": "France 24",
-   "message": "HTTP Error 403: Forbidden"
-  }
- ]
+ "erreurs": []
 }
