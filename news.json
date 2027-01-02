@@ -1,82 +1,82 @@
 {
- "genere": "2027-01-01T13:04:14+00:00",
- "genereMs": 1798808652987,
+ "genere": "2027-01-02T11:41:10+00:00",
+ "genereMs": 1798890067756,
  "themes": [
   {
    "id": "france",
    "nom": "France",
    "items": [
     {
-     "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-     "dateMs": 1798806629000
-    },
-    {
-     "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
-     "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
-     "dateMs": 1798806361000
-    },
-    {
-     "titre": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+     "titre": "Guerre au Moyen-Orient : le site nucléaire d'enrichissement de Natanz, dans le centre de l'Iran, visé par de nouvelles frappes",
      "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798805523000
+     "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798889915000
     },
     {
-     "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+     "titre": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798889589000
+    },
+    {
+     "titre": "En images : Habitations détruites, voitures inondées… La Californie passe le Nouvel An en pleine tempête",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/planete/diaporama-4273073-images-habitations-detruites-voitures-inondees-californie-passe-nouvel-an-pleine-tempete?at_medium=display&at_campaign=149",
+     "dateMs": 1798889444000
+    },
+    {
+     "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798889051000
+    },
+    {
+     "titre": "\"Il a tout ce qu'il faut pour réussir\" : Hugo Yimga-Moukouri, nouveau grand espoir du basket français ?",
+     "source": "franceinfo",
+     "lien": "https://www.franceinfo.fr/sports/basket/il-a-tout-ce-qu-il-faut-pour-reussir-hugo-yimga-moukouri-nouveau-grand-espoir-du-basket-francais_8353442.html#xtor=RSS-3-[lestitres]",
+     "dateMs": 1798888648000
+    },
+    {
+     "titre": "Lorraine : Un pompier de 29 ans meurt en intervenant sur un incendie, un autre grièvement blessé",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse?at_medium=display&at_campaign=149",
+     "dateMs": 1798888058000
+    },
+    {
+     "titre": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-     "dateMs": 1798803900000
+     "lien": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+     "dateMs": 1798887636000
     },
     {
-     "titre": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798803795000
+     "titre": "Cyberattaque : Un pirate revendique le vol de 1,5 milliard de données liées au ministère du Logement",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/high-tech/by-the-web/4273075-20270102-cyberattaque-pirate-revendique-vol-1-5-milliard-donnees-liees-ministere-logement?at_medium=display&at_campaign=149",
+     "dateMs": 1798886682000
     },
     {
-     "titre": "En Grande-Bretagne, des rassemblements masculinistes, inspirés des \"battles d'aura\" inquiètent les autorités",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798803436000
+     "titre": "Ils voulaient fêter le Nouvel An à Marrakech, ils l’ont passé bloqués dans l’avion",
+     "source": "20 Minutes",
+     "lien": "https://www.20minutes.fr/faits_divers/4273071-20270102-voulaient-feter-nouvel-an-marrakech-passe-bloques-avion?at_medium=display&at_campaign=149",
+     "dateMs": 1798885517000
     },
     {
-     "titre": "\"La ville nous appartient\", \"The Pitt\", \"Neuromancien\"… Quelles séries vous attendent en janvier 2027 ?",
-     "source": "franceinfo",
-     "lien": "https://www.franceinfo.fr/culture/series/la-ville-nous-appartient-the-pitt-neuromancien-quelles-series-vous-attendent-en-janvier-2027_8348663.html#xtor=RSS-3-[lestitres]",
-     "dateMs": 1798803412000
-    },
-    {
-     "titre": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
      "source": "Le Monde",
-     "lien": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
-     "dateMs": 1798803004000
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+     "dateMs": 1798882805000
     },
     {
-     "titre": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
-     "dateMs": 1798802358000
+     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+     "dateMs": 1798881604000
     },
     {
-     "titre": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149",
-     "dateMs": 1798801096000
-    },
-    {
-     "titre": "Les derniers vœux d’Emmanuel Macron suivis par 9,5 millions de téléspectateurs",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/arts-stars/television/4273012-20270101-derniers-voeux-emmanuel-macron-suivis-9-5-millions-telespectateurs?at_medium=display&at_campaign=149",
-     "dateMs": 1798798017000
-    },
-    {
-     "titre": "En images. « Kennedy », « The White Lotus », « Heated Rivalry »… : Les séries les plus attendues de 2027",
-     "source": "20 Minutes",
-     "lien": "https://www.20minutes.fr/serie/diaporama-4272641-images-kennedy-the-white-lotus-heated-rivalry-series-plus-attendues-2027?at_medium=display&at_campaign=149",
-     "dateMs": 1798792356000
+     "titre": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+     "source": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+     "dateMs": 1798880412000
     }
    ]
   },
@@ -85,79 +85,66 @@
    "nom": "International",
    "items": [
     {
-     "titre": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+     "titre": "États-Unis: la Californie frappée par une tempête et des inondations",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+     "dateMs": 1798889824000
+    },
+    {
+     "titre": "Why have the US and Israel launched fresh strikes on Iran?",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798888504000
+    },
+    {
+     "titre": "What we know about US and Israel's latest strikes on Iran",
+     "source": "BBC World",
+     "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798888438000
+    },
+    {
+     "titre": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+     "dateMs": 1798885596000
+    },
+    {
+     "titre": "Mort du footballeur Steve Stacey, premier professionnel d'origine noire américaine au Royaume-Uni",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/sports/20270102-mort-du-footballeur-steve-stacey-premier-professionnel-d-origine-noire-am%C3%A9ricaine-au-royaume-uni",
+     "dateMs": 1798884949000
+    },
+    {
+     "titre": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+     "source": "RFI",
+     "lien": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique",
+     "dateMs": 1798882223000
+    },
+    {
+     "titre": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
      "source": "Le Monde International",
-     "lien": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
-     "dateMs": 1798808402000
+     "lien": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
+     "dateMs": 1798880410000
     },
     {
-     "titre": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
-     "dateMs": 1798807712000
-    },
-    {
-     "titre": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
-     "dateMs": 1798807624000
-    },
-    {
-     "titre": "CAN 2027 : pourquoi le mois de janvier s'annonce décisif pour la CAF et Patrice Motsepe",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/sports/20270101-can-2027-pourquoi-janvier-decisif-caf-motsepe",
-     "dateMs": 1798807210000
-    },
-    {
-     "titre": "Royaume-Uni: le gouvernement interdit la vente de tabac aux personnes nées après 2009, une mesure inédite",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite",
-     "dateMs": 1798806013000
-    },
-    {
-     "titre": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "titre": "Smokejumping and other unusual career paths to new US Congress",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798805813000
+     "lien": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798879558000
     },
     {
-     "titre": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
-     "source": "RFI",
-     "lien": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va",
-     "dateMs": 1798805225000
-    },
-    {
-     "titre": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "titre": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
      "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798804422000
-    },
-    {
-     "titre": "In pictures: World rings in new year with spectacular celebrations",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798804027000
-    },
-    {
-     "titre": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
-     "dateMs": 1798803857000
-    },
-    {
-     "titre": "Liban : le Hezbollah bloque à nouveau des routes à Beyrouth",
-     "source": "France 24",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-liban-le-hezbollah-bloque-%C3%A0-nouveau-des-routes-%C3%A0-beyrouth",
-     "dateMs": 1798803729000
-    },
-    {
-     "titre": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-     "source": "BBC World",
-     "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "dateMs": 1798801409000
+     "lien": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+     "dateMs": 1798872792000
     }
    ]
   }
  ],
- "erreurs": []
+ "erreurs": [
+  {
+   "source": "France 24",
+   "message": "HTTP Error 403: Forbidden"
+  }
+ ]
 }
